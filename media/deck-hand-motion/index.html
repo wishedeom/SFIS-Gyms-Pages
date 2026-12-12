@@ -10,6 +10,7 @@
     main { max-width: 72rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
     h1 { margin: 0 0 1.75rem; font-size: clamp(2rem, 6vw, 3.4rem); }
     .clips { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr)); gap: 1.7rem; }
+    #industrial { margin-bottom: 2rem; }
     h2 { margin: 0 0 .6rem; font-size: 1.18rem; }
     video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #242e36; }
   </style>
@@ -17,6 +18,23 @@
 <body>
   <main>
     <h1>Deck Hand motion tests</h1>
+    <section id="industrial">
+      <h2>Stock industrial Deck Hand</h2>
+      <div class="clips">
+        <section>
+          <h3>Model turntable</h3>
+          <video controls loop muted playsinline preload="none" aria-label="Stock industrial Deck Hand turntable" poster="deck-hand-industrial-PROTO.png">
+            <source src="deck-hand-industrial-PROTO.mp4" type="video/mp4">
+          </video>
+        </section>
+        <section>
+          <h3>Tackle and get-up</h3>
+          <video controls muted playsinline preload="none" aria-label="Stock industrial Deck Hand tackle and get-up" poster="deck-hand-industrial-tackle-PROTO.png">
+            <source src="deck-hand-industrial-tackle-PROTO.mp4" type="video/mp4">
+          </video>
+        </section>
+      </div>
+    </section>
     <div class="clips">
     <section id="idle">
       <h2>Idle</h2>
