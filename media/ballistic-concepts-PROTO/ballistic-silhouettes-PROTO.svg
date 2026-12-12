@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
 <title id="title">Near-future personal weapons silhouette studies</title>
-<desc id="desc">Four fictional prop silhouettes. The compact ivory sidearm, slate patrol carbine, ochre deck scattergun, and green marksman carbine share industrial forms.</desc>
+<desc id="desc">Four fictional prop silhouettes with ceramic cladding, colored diagnostic lights, and sensor housings.</desc>
 <rect width="1200" height="760" fill="#171e24"/>
 <g fill="#222c34" stroke="#435158"><path d="M35 104h550v297H35zM615 104h550v297H615zM35 420h550v297H35zM615 420h550v297H615z"/></g>
 <g fill="#f1e7d4" font-family="system-ui, sans-serif">
 <text x="36" y="61" font-size="37" font-weight="700">Near-future personal weapons</text>
 <text x="1070" y="59" font-size="17" fill="#f2ac6a">PROTO</text>
 <g font-size="23" font-weight="700"><text x="62" y="148">Service sidearm</text><text x="642" y="148">Patrol carbine</text><text x="62" y="463">Deck scattergun</text><text x="642" y="463">Marksman carbine</text></g>
-<g font-size="15" fill="#b9c5c6"><text x="62" y="374">Compact ivory housing · dark grip</text><text x="642" y="374">Slate shell · broad side plate</text><text x="62" y="690">Ochre front shroud · heavy silhouette</text><text x="642" y="690">Slim green shell · low raised sight</text></g>
+<g font-size="15" fill="#b9c5c6"><text x="62" y="374">Ivory ceramic shell · cyan status strip</text><text x="642" y="374">Slate armor tiles · blue diagnostic window</text><text x="62" y="690">Ochre front shroud · amber condition lamps</text><text x="642" y="690">Slim green shell · raised sensor housing</text></g>
 </g>
 <g stroke="#11191d" stroke-width="4" stroke-linejoin="round">
   <g transform="translate(105 165)">
@@ -18,6 +18,8 @@
     <path fill="#af632d" d="M262 86h35v19h-35z"/>
     <path fill="#3a454a" d="M113 136h51l-20 63h-43z"/>
     <path fill="#d3bea0" d="M213 126h60l-11 28h-58z"/>
+    <path fill="#91dfd9" stroke-width="2" d="M113 74h80l-10 7h-70z"/>
+    <path fill="#b7ac99" stroke-width="2" d="M227 61l17 9-15 15h-22z"/>
   </g>
   <g transform="translate(657 169)">
     <path fill="#202930" d="M10 94l113-35h243l102 15 23 27-16 29-151 10-78-2-12 69h-37l-9-66-32-2-27 48H90l10-54-74 25z"/>
@@ -27,6 +29,9 @@
     <path fill="#c87b3b" d="M363 64h36l-20 36h-35z"/>
     <path fill="#34454f" d="M25 103l86-24v42l-74 26z"/>
     <path fill="#a7ad9b" d="M168 81h96v7h-96z"/>
+    <path fill="#213d4a" d="M274 68h60l12 12-12 13h-60l-9-13z"/>
+    <path fill="#84d8f8" stroke="none" d="M281 77h27v6h-27zM314 77h8v6h-8zM328 77h6v6h-6z"/>
+    <path fill="#9faba6" stroke-width="2" d="M169 50h43l-8 12h-43zM226 50h43l-8 12h-43z"/>
   </g>
   <g transform="translate(72 471)">
     <path fill="#1a242a" d="M8 92l146-47h252l51 20 32 34-29 44H176l-34 55h-43l10-59-84 31z"/>
@@ -35,6 +40,8 @@
     <path fill="#d9aa59" d="M326 27h102l38 31-127 5z"/>
     <path fill="#333a39" d="M355 70h113l8 28-25 34h-93z"/>
     <path fill="#c18940" d="M373 99h30l-15 23h-30z"/>
+    <path fill="#3e3b35" d="M181 56h78l14 11-14 23h-78l-12-13z"/>
+    <path fill="#ffb762" stroke="none" d="M185 68h14v8h-14zM206 68h14v8h-14zM227 68h14v8h-14z"/>
     <path fill="#455358" d="M27 102l86-26v49l-77 31z"/>
   </g>
   <g transform="translate(646 474)">
@@ -43,6 +50,8 @@
     <path fill="#87977d" d="M149 46h190l66 17-254 2z"/>
     <path fill="#343f3a" d="M173 27l22-16h102l26 10-13 19H173z"/>
     <path fill="#bac39f" d="M211 15h73l13 9h-89z"/>
+    <path fill="#3a5c60" d="M299 17l20 4-9 14h-20z"/>
+    <path fill="#adedd9" stroke="none" d="M304 22l9 2-4 6h-10zM248 78h112l13 5H244z"/>
     <path fill="#b4783e" d="M417 76h26v26h-26z"/>
     <path fill="#3d4c45" d="M29 119l72-40 3 34-63 37z"/>
   </g>
