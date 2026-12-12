@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+<title id="title">Near-future personal weapons silhouette studies</title>
+<desc id="desc">Four fictional prop silhouettes. The compact ivory sidearm, slate patrol carbine, ochre deck scattergun, and green marksman carbine share industrial forms.</desc>
+<rect width="1200" height="760" fill="#171e24"/>
+<g fill="#222c34" stroke="#435158"><path d="M35 104h550v297H35zM615 104h550v297H615zM35 420h550v297H35zM615 420h550v297H615z"/></g>
+<g fill="#f1e7d4" font-family="system-ui, sans-serif">
+<text x="36" y="61" font-size="37" font-weight="700">Near-future personal weapons</text>
+<text x="1070" y="59" font-size="17" fill="#f2ac6a">PROTO</text>
+<g font-size="23" font-weight="700"><text x="62" y="148">Service sidearm</text><text x="642" y="148">Patrol carbine</text><text x="62" y="463">Deck scattergun</text><text x="642" y="463">Marksman carbine</text></g>
+<g font-size="15" fill="#b9c5c6"><text x="62" y="374">Compact ivory housing · dark grip</text><text x="642" y="374">Slate shell · broad side plate</text><text x="62" y="690">Ochre front shroud · heavy silhouette</text><text x="642" y="690">Slim green shell · low raised sight</text></g>
+</g>
+<g stroke="#11191d" stroke-width="4" stroke-linejoin="round">
+  <g transform="translate(105 165)">
+    <path fill="#182027" d="M84 77h194l23 30-25 19-101 2-25 83H98l17-89-42-15z"/>
+    <path fill="#d6c8aa" d="M68 69l22-23h185l46 19v40l-21 17H93L68 104z"/>
+    <path fill="#eee1c4" d="M92 50h182l33 21H80z"/>
+    <path fill="#657177" d="M90 93h141l-18 14H88z"/>
+    <path fill="#af632d" d="M262 86h35v19h-35z"/>
+    <path fill="#3a454a" d="M113 136h51l-20 63h-43z"/>
+    <path fill="#d3bea0" d="M213 126h60l-11 28h-58z"/>
+  </g>
+  <g transform="translate(657 169)">
+    <path fill="#202930" d="M10 94l113-35h243l102 15 23 27-16 29-151 10-78-2-12 69h-37l-9-66-32-2-27 48H90l10-54-74 25z"/>
+    <path fill="#61757e" d="M124 62l33-25h188l54 17 61 3 15 25-14 25H124z"/>
+    <path fill="#849599" d="M156 42h187l48 16-233 8z"/>
+    <path fill="#465a65" d="M144 77h209l47-13h50l8 15-12 21H144z"/>
+    <path fill="#c87b3b" d="M363 64h36l-20 36h-35z"/>
+    <path fill="#34454f" d="M25 103l86-24v42l-74 26z"/>
+    <path fill="#a7ad9b" d="M168 81h96v7h-96z"/>
+  </g>
+  <g transform="translate(72 471)">
+    <path fill="#1a242a" d="M8 92l146-47h252l51 20 32 34-29 44H176l-34 55h-43l10-59-84 31z"/>
+    <path fill="#5b4c36" d="M147 54l33-20h141l30 42-20 39H147z"/>
+    <path fill="#b68139" d="M287 44l38-21h104l42 32 10 50-32 39H329l-33-27z"/>
+    <path fill="#d9aa59" d="M326 27h102l38 31-127 5z"/>
+    <path fill="#333a39" d="M355 70h113l8 28-25 34h-93z"/>
+    <path fill="#c18940" d="M373 99h30l-15 23h-30z"/>
+    <path fill="#455358" d="M27 102l86-26v49l-77 31z"/>
+  </g>
+  <g transform="translate(646 474)">
+    <path fill="#20292e" d="M12 110l86-48h313l76 11 22 23-14 24-122 9-146 1-19 58h-40l-9-57-47-4-78 40z"/>
+    <path fill="#556755" d="M106 79l44-38h189l67 15 75 12 12 27-14 19H111z"/>
+    <path fill="#87977d" d="M149 46h190l66 17-254 2z"/>
+    <path fill="#343f3a" d="M173 27l22-16h102l26 10-13 19H173z"/>
+    <path fill="#bac39f" d="M211 15h73l13 9h-89z"/>
+    <path fill="#b4783e" d="M417 76h26v26h-26z"/>
+    <path fill="#3d4c45" d="M29 119l72-40 3 34-63 37z"/>
+  </g>
+</g>
+</svg>
