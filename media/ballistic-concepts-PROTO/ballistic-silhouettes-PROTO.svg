@@ -7,7 +7,7 @@
 <text x="36" y="61" font-size="37" font-weight="700">Near-future personal weapons</text>
 <text x="1070" y="59" font-size="17" fill="#f2ac6a">PROTO</text>
 <g font-size="23" font-weight="700"><text x="62" y="148">Service sidearm</text><text x="642" y="148">Patrol carbine</text><text x="62" y="463">Deck scattergun</text><text x="642" y="463">Marksman carbine</text></g>
-<g font-size="15" fill="#b9c5c6"><text x="62" y="374">Ivory ceramic shell · cyan status strip</text><text x="642" y="374">Slate armor tiles · blue diagnostic window</text><text x="62" y="690">Ochre front shroud · amber condition lamps</text><text x="642" y="690">Slim green shell · raised sensor housing</text></g>
+<g font-size="15" fill="#b9c5c6"><text x="62" y="390">Ivory ceramic shell · cyan status strip</text><text x="642" y="390">Slate armor tiles · blue diagnostic window</text><text x="62" y="690">Ochre front shroud · amber condition lamps</text><text x="642" y="690">Slim green shell · raised sensor housing</text></g>
 </g>
 <g stroke="#11191d" stroke-width="4" stroke-linejoin="round">
   <g transform="translate(105 165)">
