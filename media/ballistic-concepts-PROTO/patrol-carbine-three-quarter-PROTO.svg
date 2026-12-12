@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="title desc">
+<title id="title">Patrol carbine three-quarter concept</title>
+<desc id="desc">A fictional near-future game prop showing layered slate armor, an orange access plate, and a recessed blue status window.</desc>
+<defs>
+  <radialGradient id="room"><stop stop-color="#354750"/><stop offset="1" stop-color="#161e24"/></radialGradient>
+  <linearGradient id="shell" x2=".15" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#8b9da0"/><stop offset=".48" stop-color="#60767f"/><stop offset="1" stop-color="#374851"/></linearGradient>
+  <linearGradient id="top" x2=".2" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#b8c5bd"/><stop offset="1" stop-color="#657e83"/></linearGradient>
+  <linearGradient id="dark" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#495b63"/><stop offset="1" stop-color="#1e272c"/></linearGradient>
+  <linearGradient id="orange" x2=".3" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#f9bd70"/><stop offset=".5" stop-color="#ce8145"/><stop offset="1" stop-color="#8b472b"/></linearGradient>
+  <linearGradient id="window" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#142a35"/><stop offset="1" stop-color="#274e61"/></linearGradient>
+  <radialGradient id="shadow"><stop stop-color="#0c1116" stop-opacity=".78"/><stop offset="1" stop-color="#0c1116" stop-opacity="0"/></radialGradient>
+</defs>
+<path fill="url(#room)" d="M0 0h1200v675H0z"/>
+<g font-family="system-ui,sans-serif"><text x="58" y="83" fill="#f1e8db" font-size="48" font-weight="650">Patrol carbine</text><text x="60" y="114" fill="#c1cbd0" font-size="19">Three-quarter prop study</text><text x="1080" y="79" fill="#edaa69" font-size="18">PROTO</text></g>
+<ellipse cx="612" cy="500" rx="526" ry="72" fill="url(#shadow)"/>
+<g transform="translate(96 139) scale(1.86)" stroke="#18252c" stroke-width="1.8" stroke-linejoin="round">
+  <!-- Far shell and upper bevels. -->
+  <path fill="url(#dark)" d="M37 99l122-42 38-21 173-2 120 19 32 36-8 33-140 28-140-1-76 30-109 5z"/>
+  <path fill="url(#top)" d="M12 116l117-43 30-16L37 99z"/>
+  <path fill="url(#top)" d="M129 73l40-23 28-14-38 21z"/>
+  <path fill="url(#top)" d="M169 50l179-2 22-14-173 2z"/>
+  <path fill="#789096" d="M348 48l120 21 22-16-120-19z"/>
+  <path fill="#526870" d="M468 69l30 35 24-15-32-36z"/>
+  <path fill="#2d414c" d="M498 104l-11 32 27-14 8-33z"/>
+  <!-- Rigid dark base and near armor. -->
+  <path fill="url(#dark)" d="M12 116l117-43 40-23 179-2 120 21 30 35-11 32-140 27-114-1-13 68-36 1-13-64-39-3-36 49H65l12-51-53 26z"/>
+  <path fill="#60767f" d="M23 123l94-31-1 48-81 33z"/>
+  <path fill="#364850" d="M32 130l74-24-2 29-65 27z"/>
+  <path fill="#a5aaa0" d="M118 91l14-5-4 50-12 5z"/>
+  <path fill="#5f7279" d="M77 163l12 2-15 43h-9z"/>
+  <path fill="#657880" d="M172 168l9 1 14 56-11 5z"/>
+  <path fill="url(#shell)" d="M134 81l37-26 176-1 118 21 25 31-12 24-132 24-207-1z"/>
+  <path fill="url(#top)" d="M172 58l171-2 118 21-17 9-279-5-20 14z"/>
+  <path fill="#4b606a" d="M145 99l19-15 279 5 17-8 24 25-10 18-130 24-197-1z"/>
+  <path fill="url(#dark)" d="M153 110l17-14 160 1 11 14-13 21H153z"/>
+  <path fill="#b2bcb3" d="M162 112l80 1-9 7h-71z"/>
+  <path fill="url(#window)" stroke="#203744" stroke-width="3" d="M252 105h56l13 12-13 12h-58l-9-12z"/>
+  <path fill="#91e4f7" stroke="none" d="M254 113h23v6h-23zM282 113h8v6h-8zM295 113h9v6h-9z"/>
+  <path fill="url(#orange)" d="M363 88l40 1-18 46-51 8z"/>
+  <path fill="#fbc58d" stroke="none" d="M363 90l37 1-2 4-37-1z"/>
+  <path fill="#687f86" d="M406 92l49-7 19 20-9 15-71 13z"/>
+  <path fill="#aec1bf" d="M178 62h44l-12 14h-44zM229 62h44l-10 15h-45z"/>
+  <path fill="#7f979d" d="M279 63l56-1 54 11-107 1z"/>
+  <path fill="none" stroke="#d3d9ce" stroke-opacity=".62" stroke-width="1" d="M173 55l173-2 117 21M141 150l200 1 137-24M25 120l88-29"/>
+  <path fill="none" stroke="#aec0be" stroke-opacity=".6" stroke-width=".9" d="M176 85l18 1m-12 1l10 1m245 8l19-4m-296 47h33m133-70h22"/>
+  <g fill="#c5ccc1" stroke="#2e424a" stroke-width="1"><circle cx="153" cy="95" r="3"/><circle cx="178" cy="70" r="2.4"/><circle cx="345" cy="131" r="2.8"/><circle cx="386" cy="126" r="2.5"/><circle cx="456" cy="113" r="2.7"/></g>
+</g>
+<path stroke="#64747b" opacity=".55" d="M59 583h1082"/>
+<text x="60" y="625" fill="#cad2d1" font-family="system-ui,sans-serif" font-size="19">Slate cladding, amber access cover, recessed cyan diagnostics</text>
+</svg>
