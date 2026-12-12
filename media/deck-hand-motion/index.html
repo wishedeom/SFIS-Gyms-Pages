@@ -3,103 +3,123 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Deck Hand motion tests</title>
+  <title>Stock Industrial Deck Hand | Animation Demos</title>
   <style>
     :root { color-scheme: dark; font-family: system-ui, sans-serif; background: #11171c; color: #edf1f3; }
     body { margin: 0; }
     main { max-width: 72rem; margin: auto; padding: clamp(1rem, 4vw, 3rem); }
-    h1 { margin: 0 0 1.75rem; font-size: clamp(2rem, 6vw, 3.4rem); }
-    .clips { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr)); gap: 1.7rem; }
-    #industrial { margin-bottom: 2rem; }
-    h2 { margin: 0 0 .6rem; font-size: 1.18rem; }
+    h1 { margin: 0 0 1rem; font-size: clamp(2rem, 6vw, 3.4rem); line-height: 1.12; }
+    nav { display: flex; flex-wrap: wrap; gap: .6rem 1.25rem; margin-bottom: 2rem; }
+    a { color: #ffbd72; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+    .group { margin-block: 2rem; }
+    h2 { margin: 0 0 .8rem; font-size: 1.32rem; }
+    .clips { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr)); gap: 1.25rem; }
+    .clip { background: #1c252d; border: 1px solid #35434d; border-radius: .45rem; overflow: hidden; }
+    h3 { margin: 0; padding: .7rem .85rem; font-size: 1rem; }
     video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #242e36; }
   </style>
 </head>
 <body>
   <main>
-    <h1>Deck Hand motion tests</h1>
-    <section id="industrial">
-      <h2>Stock industrial Deck Hand</h2>
+    <h1>Stock Industrial Deck Hand</h1>
+    <nav aria-label="Demo sections">
+      <a href="#industrial">Model</a>
+      <a href="#movement">Movement and interaction</a>
+      <a href="#unarmed">Unarmed attacks and recovery</a>
+    </nav>
+    <section class="group" id="industrial" aria-labelledby="industrial-title">
+      <h2 id="industrial-title">Model</h2>
       <div class="clips">
-        <section>
+        <section class="clip" id="turntable">
           <h3>Model turntable</h3>
-          <video controls loop muted playsinline preload="none" aria-label="Stock industrial Deck Hand turntable" poster="deck-hand-industrial-sash-PROTO.png">
+          <video controls loop muted playsinline preload="none" aria-label="Model turntable" poster="deck-hand-industrial-sash-PROTO.png">
             <source src="deck-hand-industrial-sash-PROTO.mp4" type="video/mp4">
-          </video>
-        </section>
-        <section>
-          <h3>Tackle and get-up</h3>
-          <video controls muted playsinline preload="none" aria-label="Stock industrial Deck Hand tackle and get-up" poster="deck-hand-industrial-sash-tackle-PROTO.png">
-            <source src="deck-hand-industrial-sash-tackle-PROTO.mp4" type="video/mp4">
+            <a href="deck-hand-industrial-sash-PROTO.mp4">Download Model turntable video</a>
           </video>
         </section>
       </div>
     </section>
-    <div class="clips">
-    <section id="idle">
-      <h2>Idle</h2>
-      <video controls loop muted playsinline preload="none" aria-label="Deck Hand Idle" poster="deck-hand-idle-PROTO.png">
-        <source src="deck-hand-idle-PROTO.mp4" type="video/mp4">
-      </video>
+    <section class="group" id="movement" aria-labelledby="movement-title">
+      <h2 id="movement-title">Movement and interaction</h2>
+      <div class="clips">
+        <section class="clip" id="idle">
+          <h3>Idle</h3>
+          <video controls loop muted playsinline preload="none" aria-label="Idle" poster="deck-hand-stock-idle-PROTO.png">
+            <source src="deck-hand-stock-idle-PROTO.mp4" type="video/mp4">
+            <a href="deck-hand-stock-idle-PROTO.mp4">Download Idle video</a>
+          </video>
+        </section>
+        <section class="clip" id="walk">
+          <h3>Walk</h3>
+          <video controls muted playsinline preload="none" aria-label="Walk" poster="deck-hand-stock-walk-PROTO.png">
+            <source src="deck-hand-stock-walk-PROTO.mp4" type="video/mp4">
+            <a href="deck-hand-stock-walk-PROTO.mp4">Download Walk video</a>
+          </video>
+        </section>
+        <section class="clip" id="turn">
+          <h3>90° step turn</h3>
+          <video controls muted playsinline preload="none" aria-label="90° step turn" poster="deck-hand-stock-turn-PROTO.png">
+            <source src="deck-hand-stock-turn-PROTO.mp4" type="video/mp4">
+            <a href="deck-hand-stock-turn-PROTO.mp4">Download 90° step turn video</a>
+          </video>
+        </section>
+        <section class="clip" id="reach">
+          <h3>Reach and press</h3>
+          <video controls muted playsinline preload="none" aria-label="Reach and press" poster="deck-hand-stock-reach-PROTO.png">
+            <source src="deck-hand-stock-reach-PROTO.mp4" type="video/mp4">
+            <a href="deck-hand-stock-reach-PROTO.mp4">Download Reach and press video</a>
+          </video>
+        </section>
+      </div>
     </section>
-    <section id="walk">
-      <h2>Walk</h2>
-      <video controls muted playsinline preload="none" aria-label="Deck Hand Walk" poster="deck-hand-walk-PROTO.png">
-        <source src="deck-hand-walk-PROTO.mp4" type="video/mp4">
-      </video>
+    <section class="group" id="unarmed" aria-labelledby="unarmed-title">
+      <h2 id="unarmed-title">Unarmed attacks and recovery</h2>
+      <div class="clips">
+        <section class="clip" id="punch">
+          <h3>Punch</h3>
+          <video controls muted playsinline preload="none" aria-label="Punch" poster="deck-hand-stock-punch-PROTO.png">
+            <source src="deck-hand-stock-punch-PROTO.mp4" type="video/mp4">
+            <a href="deck-hand-stock-punch-PROTO.mp4">Download Punch video</a>
+          </video>
+        </section>
+        <section class="clip" id="slam">
+          <h3>Two-handed slam</h3>
+          <video controls muted playsinline preload="none" aria-label="Two-handed slam" poster="deck-hand-stock-slam-PROTO.png">
+            <source src="deck-hand-stock-slam-PROTO.mp4" type="video/mp4">
+            <a href="deck-hand-stock-slam-PROTO.mp4">Download Two-handed slam video</a>
+          </video>
+        </section>
+        <section class="clip" id="kick">
+          <h3>Kick</h3>
+          <video controls muted playsinline preload="none" aria-label="Kick" poster="deck-hand-stock-kick-PROTO.png">
+            <source src="deck-hand-stock-kick-PROTO.mp4" type="video/mp4">
+            <a href="deck-hand-stock-kick-PROTO.mp4">Download Kick video</a>
+          </video>
+        </section>
+        <section class="clip" id="tackle">
+          <h3>Running tackle</h3>
+          <video controls muted playsinline preload="none" aria-label="Running tackle" poster="deck-hand-stock-tackle-PROTO.png">
+            <source src="deck-hand-stock-tackle-PROTO.mp4" type="video/mp4">
+            <a href="deck-hand-stock-tackle-PROTO.mp4">Download Running tackle video</a>
+          </video>
+        </section>
+        <section class="clip" id="get-up">
+          <h3>Get-up</h3>
+          <video controls muted playsinline preload="none" aria-label="Get-up" poster="deck-hand-stock-get-up-PROTO.png">
+            <source src="deck-hand-stock-get-up-PROTO.mp4" type="video/mp4">
+            <a href="deck-hand-stock-get-up-PROTO.mp4">Download Get-up video</a>
+          </video>
+        </section>
+        <section class="clip" id="tackle-get-up">
+          <h3>Running tackle and get-up</h3>
+          <video controls muted playsinline preload="none" aria-label="Running tackle and get-up" poster="deck-hand-industrial-sash-tackle-PROTO.png">
+            <source src="deck-hand-industrial-sash-tackle-PROTO.mp4" type="video/mp4">
+            <a href="deck-hand-industrial-sash-tackle-PROTO.mp4">Download Running tackle and get-up video</a>
+          </video>
+        </section>
+      </div>
     </section>
-    <section id="turn">
-      <h2>90° step turn</h2>
-      <video controls muted playsinline preload="none" aria-label="Deck Hand 90° step turn" poster="deck-hand-turn-PROTO.png">
-        <source src="deck-hand-turn-PROTO.mp4" type="video/mp4">
-      </video>
-    </section>
-    <section id="reach">
-      <h2>Reach and press</h2>
-      <video controls muted playsinline preload="none" aria-label="Deck Hand Reach and press" poster="deck-hand-reach-PROTO.png">
-        <source src="deck-hand-reach-PROTO.mp4" type="video/mp4">
-      </video>
-    </section>
-    </div>
-    <h2 id="unarmed">Unarmed attacks</h2>
-    <div class="clips">
-      <section id="punch">
-        <h3>Punch</h3>
-        <video controls muted playsinline preload="none" aria-label="Deck Hand Punch" poster="deck-hand-punch-PROTO.png">
-          <source src="deck-hand-punch-PROTO.mp4" type="video/mp4">
-        </video>
-      </section>
-      <section id="slam">
-        <h3>Two-handed slam</h3>
-        <video controls muted playsinline preload="none" aria-label="Deck Hand two-handed slam" poster="deck-hand-slam-clasp-PROTO.png">
-          <source src="deck-hand-slam-clasp-PROTO.mp4" type="video/mp4">
-        </video>
-      </section>
-      <section id="kick">
-        <h3>Kick</h3>
-        <video controls muted playsinline preload="none" aria-label="Deck Hand exaggerated kick" poster="deck-hand-kick-exaggerated-PROTO.png">
-          <source src="deck-hand-kick-exaggerated-PROTO.mp4" type="video/mp4">
-        </video>
-      </section>
-      <section id="tackle">
-        <h3>Jump tackle</h3>
-        <video controls muted playsinline preload="none" aria-label="Deck Hand jump tackle" poster="deck-hand-tackle-low-dive-PROTO.png">
-          <source src="deck-hand-tackle-low-dive-PROTO.mp4" type="video/mp4">
-        </video>
-      </section>
-      <section id="get-up">
-        <h3>Get up</h3>
-        <video controls muted playsinline preload="none" aria-label="Deck Hand get-up" poster="deck-hand-get-up-launch-PROTO.png">
-          <source src="deck-hand-get-up-launch-PROTO.mp4" type="video/mp4">
-        </video>
-      </section>
-      <section id="tackle-get-up">
-        <h3>Jump tackle and get up</h3>
-        <video controls muted playsinline preload="none" aria-label="Deck Hand jump tackle and get-up sequence" poster="deck-hand-tackle-get-up-low-dive-PROTO.png">
-          <source src="deck-hand-tackle-get-up-low-dive-PROTO.mp4" type="video/mp4">
-        </video>
-      </section>
-    </div>
   </main>
 </body>
 </html>
