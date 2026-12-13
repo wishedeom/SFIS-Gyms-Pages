@@ -21,6 +21,9 @@
     .comparison img { display: block; width: 100%; max-height: min(65dvh, 560px); object-fit: contain; background: #17201d; }
     .comparison figcaption { margin-bottom: .65rem; color: #d1d9cd; }
     .comparison a:focus-visible { outline: 2px solid #d0ad6f; outline-offset: 3px; }
+    #reference-options:not([hidden]) { display: flex; flex-wrap: wrap; gap: .45rem; margin: .75rem 0; }
+    #reference-options button { color: #efe9d8; background: #283a31; border: 1px solid #657e6f; border-radius: .25rem; font: inherit; padding: .35rem .65rem; cursor: pointer; }
+    #reference-options button[aria-pressed="true"] { color: #101917; background: #f1cc8f; border-color: #f1cc8f; }
   </style>
 </head>
 <body>
@@ -31,6 +34,7 @@
   <section class="comparison" aria-labelledby="reference-title">
     <div class="comparison-inner">
       <h2 id="reference-title">Concept comparison</h2>
+      <div id="reference-options" role="group" aria-label="Hub concept angles" hidden></div>
       <figure>
         <figcaption><span id="reference-name" aria-live="polite">Five-way annular core</span> · AI-generated · PROTO</figcaption>
         <a id="reference-link" href="../images/five-way-annular-core-PROTO.webp" aria-label="Open full-size concept art for Five-way annular core">
@@ -50,6 +54,7 @@
     const referenceImage = document.querySelector("#reference-image");
     const referenceLink = document.querySelector("#reference-link");
     const referenceName = document.querySelector("#reference-name");
+    const referenceOptions = document.querySelector("#reference-options");
     const references = [
       ["Five-way annular core", "../images/five-way-annular-core-PROTO.webp", "Five gold bridges meet above a recessed green annular core."],
       ["Elevated waveguide", "../component-studies/waveguide-PROTO.webp", "An isolated gold waveguide with ribbed collars and exposed conductors."],
@@ -58,15 +63,35 @@
       ["Core vessel", "../component-studies/core-PROTO.webp", "A tall green core vessel surrounded by gold guard hoops."],
       ["Annular deck sector", "../component-studies/annulus-PROTO.webp", "A curved gold deck sector with grilles and a green inner wall."],
     ];
-    window.showQuantumReference = index => {
-      const reference = references[index];
-      if (!reference) return;
+    const hubReferences = [
+      references[3],
+      ["Hub socket and hatch", "../component-studies/hub-socket-hatch-PROTO.webp", "A gold bridge socket with its keyed sleeve, bolts, and the jade hatch seam."],
+      ["Hub underside coupling", "../component-studies/hub-underside-coupling-PROTO.webp", "The recessed green coupling, gold retaining ring, and radial supports under the junction."],
+    ];
+    function displayReference(reference) {
       const [name, path, description] = reference;
       referenceImage.src = path;
       referenceImage.alt = description;
       referenceLink.href = path;
       referenceLink.setAttribute("aria-label", "Open full-size concept art for " + name);
       referenceName.textContent = name;
+    }
+    for (const [index, label] of ["Overview", "Socket and hatch", "Underside coupling"].entries()) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = label;
+      button.addEventListener("click", () => {
+        displayReference(hubReferences[index]);
+        for (const option of referenceOptions.children) option.setAttribute("aria-pressed", String(option === button));
+      });
+      referenceOptions.append(button);
+    }
+    window.showQuantumReference = index => {
+      const reference = references[index];
+      if (!reference) return;
+      displayReference(reference);
+      referenceOptions.hidden = index !== 3;
+      for (const [i, option] of Array.from(referenceOptions.children).entries()) option.setAttribute("aria-pressed", String(i === 0));
     };
     async function loadBinary(path) {
       const response = await fetch(path);
@@ -77,7 +102,7 @@
       if (typeof Engine === "undefined") throw new Error("The Godot loader could not download.");
       const missing = Engine.getMissingFeatures({ threads: false });
       if (missing.length) throw new Error(missing.join(" "));
-      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-8910a51ba28070c6.pck.gz")]);
+      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-332c19f67c170ea6.pck.gz")]);
       status.textContent = "Starting Godot…";
       const canvas = document.querySelector("#canvas");
       const engine = new Engine({ executable: "index", canvas, canvasResizePolicy: 0, persistentPaths: [], focusCanvas: false });
