@@ -6,14 +6,21 @@
   <title>Five-way annular core · Godot viewer</title>
   <style>
     :root { color-scheme: dark; background: #101917; color: #efe9d8; font: 16px system-ui, sans-serif; }
-    body { margin: 0; height: 100dvh; display: grid; grid-template-rows: minmax(0, 1fr) auto; }
-    main { position: relative; min-height: 0; }
+    body { margin: 0; }
+    main { position: relative; height: clamp(380px, 72dvh, 820px); }
     canvas { display: block; width: 100%; height: 100%; touch-action: none; }
     canvas:focus-visible { outline: 2px solid #d0ad6f; outline-offset: -2px; }
     #status { position: absolute; inset: 0; display: grid; place-content: center; padding: 1rem; text-align: center; background: #101917; }
     #status[hidden] { display: none; }
     nav { display: flex; flex-wrap: wrap; gap: .35rem 1rem; padding: .55rem 1rem; border-top: 1px solid #465e52; }
     a { color: #f1cc8f; }
+    .comparison { padding: .85rem 1rem 1.2rem; border-top: 1px solid #465e52; }
+    .comparison-inner { width: min(100%, 66rem); margin: auto; }
+    .comparison h2 { font: 1.45rem Georgia, serif; margin: 0 0 .35rem; }
+    .comparison figure { margin: 0; }
+    .comparison img { display: block; width: 100%; max-height: min(65dvh, 560px); object-fit: contain; background: #17201d; }
+    .comparison figcaption { margin-bottom: .65rem; color: #d1d9cd; }
+    .comparison a:focus-visible { outline: 2px solid #d0ad6f; outline-offset: 3px; }
   </style>
 </head>
 <body>
@@ -21,6 +28,17 @@
     <canvas id="canvas" tabindex="0" aria-label="Interactive Godot model viewer"></canvas>
     <div id="status" role="status">Loading the Godot viewer…</div>
   </main>
+  <section class="comparison" aria-labelledby="reference-title">
+    <div class="comparison-inner">
+      <h2 id="reference-title">Concept comparison</h2>
+      <figure>
+        <figcaption><span id="reference-name" aria-live="polite">Five-way annular core</span> · AI-generated · PROTO</figcaption>
+        <a id="reference-link" href="../images/five-way-annular-core-PROTO.webp" aria-label="Open full-size concept art for Five-way annular core">
+          <img id="reference-image" src="../images/five-way-annular-core-PROTO.webp" alt="Five gold bridges meet above a recessed green annular core.">
+        </a>
+      </figure>
+    </div>
+  </section>
   <nav aria-label="Related references">
     <a href="../#five-way-annular-core">Concept gallery</a>
     <a href="../component-studies/">Modelling plans</a>
@@ -29,6 +47,27 @@
   <script src="index.js"></script>
   <script>
     const status = document.querySelector("#status");
+    const referenceImage = document.querySelector("#reference-image");
+    const referenceLink = document.querySelector("#reference-link");
+    const referenceName = document.querySelector("#reference-name");
+    const references = [
+      ["Five-way annular core", "../images/five-way-annular-core-PROTO.webp", "Five gold bridges meet above a recessed green annular core."],
+      ["Elevated waveguide", "../component-studies/waveguide-PROTO.webp", "An isolated gold waveguide with ribbed collars and exposed conductors."],
+      ["Cryogenic tower", "../component-studies/tower-PROTO.webp", "A green tower with a gold bridge socket and service balcony."],
+      ["Pentagonal hub", "../component-studies/hub-PROTO.webp", "A gold pentagonal junction with five radial connections."],
+      ["Core vessel", "../component-studies/core-PROTO.webp", "A tall green core vessel surrounded by gold guard hoops."],
+      ["Annular deck sector", "../component-studies/annulus-PROTO.webp", "A curved gold deck sector with grilles and a green inner wall."],
+    ];
+    window.showQuantumReference = index => {
+      const reference = references[index];
+      if (!reference) return;
+      const [name, path, description] = reference;
+      referenceImage.src = path;
+      referenceImage.alt = description;
+      referenceLink.href = path;
+      referenceLink.setAttribute("aria-label", "Open full-size concept art for " + name);
+      referenceName.textContent = name;
+    };
     async function loadBinary(path) {
       const response = await fetch(path);
       if (!response.ok) throw new Error("Could not load " + path + " (" + response.status + ")");
@@ -38,7 +77,7 @@
       if (typeof Engine === "undefined") throw new Error("The Godot loader could not download.");
       const missing = Engine.getMissingFeatures({ threads: false });
       if (missing.length) throw new Error(missing.join(" "));
-      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-90cde51d7d322f77.pck.gz")]);
+      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-8910a51ba28070c6.pck.gz")]);
       status.textContent = "Starting Godot…";
       const canvas = document.querySelector("#canvas");
       const engine = new Engine({ executable: "index", canvas, canvasResizePolicy: 0, persistentPaths: [], focusCanvas: false });
