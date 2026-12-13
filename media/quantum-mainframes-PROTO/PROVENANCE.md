@@ -1,0 +1,83 @@
+# Quantum mainframe studies
+
+**AI-GENERATED — PROTO ONLY.** Generated with the built-in OpenAI ImageGen tool, using an independent text prompt per study. Web copies are resized and encoded as WebP. Design exploration only. No final-use approval.
+
+## images/cryostat-hall-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. A cavernous shipboard research hall with a suspended five-tier gold cryostat chandelier, dark green access gantries, glass safety enclosure, one tiny technician for scale. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/distributed-vault-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Long armored starship vault of repeating squat green compute bays, paired golden thermal headers and a narrow grated service aisle; grounded industrial design. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/annular-core-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Circular machine chamber with a gold segmented annulus around a deep green central instrument, radial access paths and strong overhead view. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/central-spindle-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Tall freestanding double-ended spinal quantum mainframe, dark jade shielding petals and gold frame, seen from a low angle on a small machinery deck. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/optical-cathedral-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Light-filled emerald glass optical computing hall, a long gold optical bench with repeated stations and suspended beam guides, daylight and architectural perspective. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/modular-bulkhead-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Compact wall-mounted quantum system along a ship passage, green lockers, removable gold cassettes and a short operator alcove, direct elevation perspective. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/underfloor-vault-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Cutaway-style architectural concept showing a green ship deck with a recessed quantum machine under it, golden rails and risers, open floor hatch and human-scale steps. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/portable-node-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. A compact hardened quantum node in a jade-green transport shell on a docking pedestal, brushed gold mechanical register frame, studio industrial design. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/nested-shields-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Independent machine cutaway study with concentric gold thermal shields pulled back to reveal a dark green inner vessel, physically plausible layered silhouettes. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/dual-core-bridge-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Two opposing green quantum towers linked by a rigid overhead gold waveguide bridge, strong bilateral composition, claustrophobic ship bay. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/gold-thermal-stage-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Macro study of a satin gold cryostat thermal stage with precisely routed coaxial loops, dark green ceramic collars and small machined fasteners. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/qubit-cartridge-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Macro product view of an extracted black-green ceramic quantum cartridge with gold bond wires beneath a clear protective lid, metal guide rails and a gloved hand for scale. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/blind-mate-connector-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Macro close-up of a rugged jade keyed blind-mate connector half seated into its gold contact block, distinct guides and witness marks. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/optical-feedthrough-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Side-on macro of a row of green glass optical feedthroughs in machined gold collars with graspable caps and neatly guided fiber bundles. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/service-latch-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Close-up of a gold lever latch on a scratched green shield door with a recessed gasket, captive hinge, and clear visual open position. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/coolant-manifold-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Macro of a brushed gold cold-loop manifold with green ceramic pipe jackets and a mechanical isolation handle, dark believable machinery surrounding it. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/status-panel-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Close frontal shot of a green enamel service panel with tiny discrete gold-backed status lenses, recessed analog controls, and one protected lever. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/vibration-isolator-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Low macro across the foot of a machine, gold flexure stack and dark green elastomer bellows separating hull deck and quantum enclosure. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/fiber-comb-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Overhead macro of tidy emerald fiber leads threading through a gold routing comb, shadows, visible bends and a removable retainer. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
+
+## images/ceramic-resonator-PROTO.webp
+
+Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. Extreme macro of a faceted bottle-green ceramic resonator locked in a gold split clamp, subtle imperfections, material and joining study. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
