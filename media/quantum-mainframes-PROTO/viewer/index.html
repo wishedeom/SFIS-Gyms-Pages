@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Five-way annular core · Godot viewer</title>
+  <style>
+    :root { color-scheme: dark; background: #101917; color: #efe9d8; font: 16px system-ui, sans-serif; }
+    body { margin: 0; height: 100dvh; display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+    main { position: relative; min-height: 0; }
+    canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+    canvas:focus-visible { outline: 2px solid #d0ad6f; outline-offset: -2px; }
+    #status { position: absolute; inset: 0; display: grid; place-content: center; padding: 1rem; text-align: center; background: #101917; }
+    #status[hidden] { display: none; }
+    nav { display: flex; flex-wrap: wrap; gap: .35rem 1rem; padding: .55rem 1rem; border-top: 1px solid #465e52; }
+    a { color: #f1cc8f; }
+  </style>
+</head>
+<body>
+  <main>
+    <canvas id="canvas" tabindex="0" aria-label="Interactive Godot model viewer"></canvas>
+    <div id="status" role="status">Loading the Godot viewer…</div>
+  </main>
+  <nav aria-label="Related references">
+    <a href="../#five-way-annular-core">Concept gallery</a>
+    <a href="../component-studies/">Modelling plans</a>
+    <a href="previews/">Still previews and demo clip</a>
+  </nav>
+  <script src="index.js"></script>
+  <script>
+    const status = document.querySelector("#status");
+    async function loadBinary(path) {
+      const response = await fetch(path);
+      if (!response.ok) throw new Error("Could not load " + path + " (" + response.status + ")");
+      return new Response(response.body.pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+    }
+    async function start() {
+      if (typeof Engine === "undefined") throw new Error("The Godot loader could not download.");
+      const missing = Engine.getMissingFeatures({ threads: false });
+      if (missing.length) throw new Error(missing.join(" "));
+      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-24fae5d29f970e71.pck.gz")]);
+      status.textContent = "Starting Godot…";
+      const canvas = document.querySelector("#canvas");
+      const engine = new Engine({ executable: "index", canvas, canvasResizePolicy: 0, persistentPaths: [], focusCanvas: false });
+      new ResizeObserver(() => {
+        canvas.width = Math.max(1, canvas.clientWidth);
+        canvas.height = Math.max(1, canvas.clientHeight);
+      }).observe(canvas);
+      Engine.loadFromBuffer("index", wasm);
+      await engine.preloadFile(pack, "index.pck");
+      await engine.init();
+      await engine.start({ args: ["--main-pack", "index.pck"] });
+      status.hidden = true;
+    }
+    start().catch(error => {
+      console.error(error);
+      status.textContent = "The viewer could not start. " + error.message;
+    });
+  </script>
+</body>
+</html>
