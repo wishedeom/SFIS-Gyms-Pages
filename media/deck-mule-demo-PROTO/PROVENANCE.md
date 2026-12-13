@@ -1,0 +1,5 @@
+# Deck Mule Motion Demo
+
+**AI-derived — PROTO ONLY.** The original Deck Mule, shorter and taller proportion revision, and simplified geometry sheet were generated with OpenAI built-in image generation. The Deck Mule mesh, rigid rig, and four motion clips were modeled and animated in Blender using those references. The video was rendered in Blender. The interactive preview imports the animated GLB into Godot 4.4.
+
+No external textures, models, or audio are included. The Blender source, scripts, and Godot project remain in the private source workspace. No final-use approval is recorded.
