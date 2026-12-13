@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hub socket material studies · PROTO</title>
+  <style>
+    :root { color-scheme: dark; background: #111815; color: #efeade; font: 16px/1.55 system-ui, sans-serif; }
+    body { margin: 0; } main { width: min(94%, 78rem); margin: auto; padding-bottom: 2rem; }
+    header { padding: 2.3rem 0 1.5rem; }
+    h1, h2 { font-family: Georgia, serif; font-weight: 400; line-height: 1.1; margin: 0 0 .6rem; }
+    h1 { font-size: clamp(2.4rem, 6vw, 4.7rem); } h2 { font-size: 1.6rem; }
+    a, .status { color: #f4ca87; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    .status { margin: 0 0 .9rem; font: .8rem ui-monospace, monospace; letter-spacing: .07em; }
+    header p { margin: .65rem 0 0; max-width: 68ch; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    figure { margin: 0; background: #1a2420; border: 1px solid #40564a; }
+    figure img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: contain; background: #202221; }
+    figcaption { padding: .9rem 1rem 1rem; } figcaption p { margin: .55rem 0 0; color: #cbd5ca; }
+    footer { margin-top: 1.5rem; }
+    @media (max-width: 44rem) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="status">AI-GENERATED · PROTO ONLY</p>
+    <h1>Hub socket material studies</h1>
+    <p>Gold picks out the outer shell and retaining rings. Grey steel follows the sliding and bolted interfaces. Green enamel identifies insulated panels, and recessed amber emitters indicate powered state.</p>
+  </header>
+  <div class="grid">
+    <figure>
+      <a href="gold-PROTO.webp"><img src="gold-PROTO.webp" alt="A curved satin gold flange with visible brushing and polished bevels"></a>
+      <figcaption>
+        <h2>Brushed gold</h2>
+        <p>Run the brushing around the barrel. Give the broad faces a soft, elongated highlight and let the tool-cut bevels catch a finer edge. Keep scratches near fasteners and handling points.</p>
+        <p><strong>Shader starting point</strong> · Metallic 1.0. Roughness 0.30–0.40 across brushed faces and 0.18–0.25 on bevels.</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="grey-metal-PROTO.webp"><img src="grey-metal-PROTO.webp" alt="Machined charcoal-grey steel with stepped bearing surfaces and a recessed fastener"></a>
+      <figcaption>
+        <h2>Grey machined steel</h2>
+        <p>Put fine concentric tool marks in the bore. Keep the recessed walls dark and dry-looking, with a narrow, brighter bearing land where the plug slides.</p>
+        <p><strong>Shader starting point</strong> · Metallic 1.0. Roughness 0.42–0.55 on recesses and 0.22–0.32 on bearing lands.</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="emissive-PROTO.webp"><img src="emissive-PROTO.webp" alt="Identical recessed indicator slots shown with dark amber inserts at left and lit amber inserts at right"></a>
+      <figcaption>
+        <h2>Amber emissive inserts</h2>
+        <p>The unpowered lenses read as smoked honey glass. The powered lenses give each slot a bright center and preserve the dark dividers. Keep reflected spill close to the housing.</p>
+        <p><strong>Shader starting point</strong> · Mask emission to the lenses. Check the off and powered states at the same exposure, then tune bloom just enough to soften the brightest edges.</p>
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="green-PROTO.webp"><img src="green-PROTO.webp" alt="Deep jade ceramic enamel with a broad satin highlight and subtly pebbled finish"></a>
+      <figcaption>
+        <h2>Jade ceramic enamel</h2>
+        <p>Use a dense green coating over dark metal. Its broad highlight and fine orange-peel texture separate it from the brushed rings. Keep any exposed substrate to occasional edge chips.</p>
+        <p><strong>Shader starting point</strong> · Metallic 0.0 on enamel. Roughness 0.32–0.46, with a weak micro-normal. Use a separate metallic mask for exposed substrate.</p>
+      </figcaption>
+    </figure>
+  </div>
+  <footer>
+    <a href="../component-studies/#socket-subassembly">Socket design and exploded concept</a> ·
+    <a href="../viewer/">Godot orbit viewer</a> ·
+    <a href="PROVENANCE.md">Generation prompts and provenance</a>
+  </footer>
+</main>
+</body>
+</html>

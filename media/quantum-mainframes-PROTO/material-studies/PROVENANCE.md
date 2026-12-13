@@ -1,0 +1,19 @@
+# Socket material study prompts
+
+**AI-GENERATED — PROTO ONLY.** Four independent built-in ImageGen edits used the assembled hub socket concept in `../component-studies/socket-assembled-PROTO.webp` as context. Output images were resized and converted to WebP. No final-use approval.
+
+## gold-PROTO.webp
+
+Create a photorealistic standalone material concept study for the pictured quantum mainframe socket. Satin brushed gold alloy on a short curved machined ring quadrant, warm honey rather than orange, directional circumferential grain, crisp narrower polished tool bevels, a single dark recessed fastener seat and extremely sparse fine wear at wrench contact. Gold is reflective only, with no light sources on it. Put the study coupon in a fixed neutral charcoal studio, near-front three-quarter macro angle, soft white grazing key from upper left and a weak neutral fill. Centre one large swatch, with room around its edges, clear substrate thickness and seams, studio product photography, landscape. The source photo is material and design context; isolate the specified material behavior so it is easy to compare. No text, logos, hands or charts.
+
+## grey-metal-PROTO.webp
+
+Create a photorealistic standalone material concept study for the pictured quantum mainframe socket. Neutral graphite-grey machined steel on a short curved ring quadrant with a stepped dark bore, subtle concentric lathe marks, polished bearing land and bead-blasted recessed wall. One grey captive screw in a machined pocket. Neutral grey, no blue tint or visible rust, minimal wear. No glowing parts. Put the study coupon in a fixed neutral charcoal studio, near-front three-quarter macro angle, soft white grazing key from upper left and a weak neutral fill. Centre one large swatch, with room around its edges, clear substrate thickness and seams, studio product photography, landscape. The source photo is material and design context; isolate the specified material behavior so it is easy to compare. No text, logos, hands or charts.
+
+## emissive-PROTO.webp
+
+Create a photorealistic standalone material concept study for the pictured quantum mainframe socket. Study two matching adjacent recessed four-slot indicator cartridges in charcoal steel housings on a short curved ring quadrant. One cartridge off shows dark translucent honey glass, the other is powered with warm amber slits. Keep each emitter slot and divider clearly defined. Tight bloom only, local warm spill on adjacent metal, no floating glow. Match brightness to a service indicator rather than a lamp. Put the study coupon in a fixed neutral charcoal studio, near-front three-quarter macro angle, soft white grazing key from upper left and a weak neutral fill. Centre one large swatch, with room around its edges, clear substrate thickness and seams, studio product photography, landscape. The source photo is material and design context; isolate the specified material behavior so it is easy to compare. No text, logos, hands or charts.
+
+## green-PROTO.webp
+
+Create a photorealistic standalone material concept study for the pictured quantum mainframe socket. Deep jade green satin ceramic enamel on a short curved ring quadrant with rounded edges and two panel steps. Show a slower broader highlight than metal, subtle orange peel at grazing angles, one tiny dark steel exposure at an edge and protected smoother green near recesses. Deep green hue stays legible in shade. No emissive glow. Put the study coupon in a fixed neutral charcoal studio, near-front three-quarter macro angle, soft white grazing key from upper left and a weak neutral fill. Centre one large swatch, with room around its edges, clear substrate thickness and seams, studio product photography, landscape. The source photo is material and design context; isolate the specified material behavior so it is easy to compare. No text, logos, hands or charts.
