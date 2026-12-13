@@ -34,7 +34,7 @@
   <section class="comparison" aria-labelledby="reference-title">
     <div class="comparison-inner">
       <h2 id="reference-title">Concept comparison</h2>
-      <div id="reference-options" role="group" aria-label="Hub concept angles" hidden></div>
+      <div id="reference-options" role="group" aria-label="Concept views" hidden></div>
       <figure>
         <figcaption><span id="reference-name" aria-live="polite">Five-way annular core</span> · AI-generated · PROTO</figcaption>
         <a id="reference-link" href="../images/five-way-annular-core-PROTO.webp" aria-label="Open full-size concept art for Five-way annular core">
@@ -62,6 +62,7 @@
       ["Pentagonal hub", "../component-studies/hub-PROTO.webp", "A gold pentagonal junction with five radial connections."],
       ["Core vessel", "../component-studies/core-PROTO.webp", "A tall green core vessel surrounded by gold guard hoops."],
       ["Annular deck sector", "../component-studies/annulus-PROTO.webp", "A curved gold deck sector with grilles and a green inner wall."],
+      ["Assembled hub socket", "../component-studies/socket-assembled-PROTO.webp", "A short gold socket with a stepped open bore, split shell, and a bolted locking ring."],
     ];
     const hubReferences = [
       references[3],
@@ -76,22 +77,31 @@
       referenceLink.setAttribute("aria-label", "Open full-size concept art for " + name);
       referenceName.textContent = name;
     }
-    for (const [index, label] of ["Overview", "Socket and hatch", "Underside coupling"].entries()) {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.textContent = label;
-      button.addEventListener("click", () => {
-        displayReference(hubReferences[index]);
-        for (const option of referenceOptions.children) option.setAttribute("aria-pressed", String(option === button));
-      });
-      referenceOptions.append(button);
-    }
+    const detailOptions = {
+      3: hubReferences.map((reference, index) => [reference, ["Overview", "Socket and hatch", "Underside coupling"][index]]),
+      6: [
+        [references[6], "Assembled"],
+        [["Exploded hub socket", "../component-studies/socket-exploded-PROTO.webp", "The socket flange, sleeve, segmented shell, and locking ring pulled apart along their common axis."], "Exploded"],
+      ],
+    };
     window.showQuantumReference = index => {
       const reference = references[index];
       if (!reference) return;
       displayReference(reference);
-      referenceOptions.hidden = index !== 3;
-      for (const [i, option] of Array.from(referenceOptions.children).entries()) option.setAttribute("aria-pressed", String(i === 0));
+      referenceOptions.replaceChildren();
+      const options = detailOptions[index] || [];
+      referenceOptions.hidden = !options.length;
+      for (const [i, [art, label]] of options.entries()) {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = label;
+        button.setAttribute("aria-pressed", String(i === 0));
+        button.addEventListener("click", () => {
+          displayReference(art);
+          for (const option of referenceOptions.children) option.setAttribute("aria-pressed", String(option === button));
+        });
+        referenceOptions.append(button);
+      }
     };
     async function loadBinary(path) {
       const response = await fetch(path);
@@ -102,7 +112,7 @@
       if (typeof Engine === "undefined") throw new Error("The Godot loader could not download.");
       const missing = Engine.getMissingFeatures({ threads: false });
       if (missing.length) throw new Error(missing.join(" "));
-      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-332c19f67c170ea6.pck.gz")]);
+      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-0c8a9012fce393fe.pck.gz")]);
       status.textContent = "Starting Godot…";
       const canvas = document.querySelector("#canvas");
       const engine = new Engine({ executable: "index", canvas, canvasResizePolicy: 0, persistentPaths: [], focusCanvas: false });

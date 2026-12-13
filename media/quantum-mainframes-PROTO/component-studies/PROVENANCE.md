@@ -36,3 +36,17 @@ Detailed close-up concept art for the existing emerald green and gold pentagonal
 **AI-GENERATED — PROTO ONLY.** Built-in ImageGen edit of the existing hub concept. Resized and converted to WebP.
 
 Detailed underside oblique concept art of the same pentagonal green and gold industrial quantum junction. See the fivefold body and underside central down-looking coupling within a shallow protected recess, a green segmented ceramic annulus, gold retaining ring with captive bolts, five bracket arms leading toward the radial bridge sockets and recessed dark protective grilles. Keep this a physically readable shallow assembly compatible with a fixed clearance beneath it, concise realistic manufactured part forms, neutral studio background. No text, no diagram, single landscape image.
+
+
+## socket-assembled-PROTO.webp
+
+**AI-GENERATED — PROTO ONLY.** Built-in ImageGen study based on the hub socket and hatch reference. Resized and converted to WebP.
+
+Isolate exactly ONE of the five protruding circular waveguide sockets from this gold and jade sci-fi junction. Detailed studio concept reference for a 3D modeller. Show the complete single coaxial socket neck as a detachable assembly, three-quarter front view into its actual open stepped dark bore. Rear mounting flange, jade gasket, short gold segmented barrel, an exposed band of real vent slots under outer shell, thick gold front locking flange with eight equally spaced recessed fasteners and a single registration key at twelve o'clock. The outer shell pieces have clear seams and captive screws. Reference-like radial proportions: broad and short, total length less than half the outer diameter. Machined satin gold, dark steel, jade ceramic. No hub body, no second socket, no text, no graphics, neutral charcoal background, clean silhouette.
+
+
+## socket-exploded-PROTO.webp
+
+**AI-GENERATED — PROTO ONLY.** Built-in ImageGen study based on the hub socket and hatch reference. Resized and converted to WebP.
+
+Exploded-view render for a 3D modeller of ONE of the five short protruding gold circular waveguide sockets shown in the reference. Components separated along a single horizontal axis with small readable gaps: rear bolted mounting flange with thin green gasket, hollow dark sleeve with stepped through-bore and three locking lugs, short split gold shell with vent windows, then a thick front gold locking ring with eight screw seats and individual fasteners. Maintain a genuinely open female bore. Show part thickness, keyways, vent openings and how sleeves nest. Use charcoal studio background, warm brushed gold alloy, dark steel and jade green insulation. No text or arrows, no complete hub, a single coherent mechanical exploded assembly.
