@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Water bubbles · PROTO</title>
+  <style>
+    :root { color-scheme: dark; background: #10161b; color: #e4efef; font: 16px/1.5 system-ui, sans-serif; }
+    body { width: min(92%, 65rem); margin: 1.5rem auto 2.5rem; }
+    h1 { margin: 0 0 .6rem; font: 2.8rem/1.12 Georgia, serif; }
+    main { position: relative; background: #18242d; border: 1px solid #657d87; }
+    canvas { display: block; width: 100%; height: clamp(310px, 61dvh, 540px); }
+    #status { position: absolute; inset: 0; display: grid; place-items: center; padding: 1.4rem; text-align: center; background: #18242d; }
+    #status[hidden] { display: none; }
+    .controls { display: flex; gap: .65rem 1.3rem; flex-wrap: wrap; align-items: center; margin-top: .8rem; }
+    label { display: flex; gap: .7rem; align-items: center; }
+    input { width: min(31vw, 12rem); }
+    button { font: inherit; color: inherit; background: #22343e; border: 1px solid #657d87; border-radius: .28rem; padding: .36rem .75rem; cursor: pointer; }
+    :focus-visible { outline: 2px solid #a4e1ed; outline-offset: 3px; }
+    a { color: #aae3ee; }
+    p { max-width: 62ch; }
+  </style>
+</head>
+<body>
+  <h1>Water bubbles</h1>
+  <p>Clear-water screen material · PROTO</p>
+  <main>
+    <canvas id="canvas" role="img" aria-label="Air bubbles rise through still water and disturb the surface."></canvas>
+    <div id="status" role="status">Loading the shader…</div>
+  </main>
+  <div class="controls" aria-label="Shader controls">
+    <label>Bubble density <input id="density" type="range" min="0" max="100" value="72" disabled></label>
+    <button id="pause" type="button" aria-pressed="false" disabled>Pause</button>
+    <button id="restart" type="button" disabled>Restart</button>
+  </div>
+  <script src="index.js"></script>
+  <script>
+    const status = document.querySelector("#status");
+    const density = document.querySelector("#density");
+    const pause = document.querySelector("#pause");
+    const restart = document.querySelector("#restart");
+    const canvas = document.querySelector("#canvas");
+    let paused = false;
+    density.addEventListener("input", () => waterBubbleControl("density", Number(density.value) / 100));
+    pause.addEventListener("click", () => {
+      paused = !paused;
+      waterBubbleControl("pause", paused);
+      pause.textContent = paused ? "Resume" : "Pause";
+      pause.setAttribute("aria-pressed", String(paused));
+    });
+    restart.addEventListener("click", () => waterBubbleControl("restart"));
+
+    async function loadBinary(path) {
+      const response = await fetch(path);
+      if (!response.ok) throw new Error("Could not load " + path + " (" + response.status + ")");
+      return new Response(response.body.pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+    }
+    async function start() {
+      const missing = Engine.getMissingFeatures({threads: false});
+      if (missing.length) throw new Error(missing.join(" "));
+      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-7f89a5cb5d398c81.pck.gz")]);
+      const engine = new Engine({executable: "index", canvas, canvasResizePolicy: 0, persistentPaths: [], focusCanvas: false});
+      new ResizeObserver(() => {
+        canvas.width = Math.max(1, canvas.clientWidth);
+        canvas.height = Math.max(1, canvas.clientHeight);
+      }).observe(canvas);
+      Engine.loadFromBuffer("index", wasm);
+      await engine.preloadFile(pack, "index.pck");
+      await engine.init();
+      await engine.start({args: ["--main-pack", "index.pck"]});
+      density.disabled = pause.disabled = restart.disabled = false;
+      status.hidden = true;
+    }
+    start().catch(error => {
+      console.error(error);
+      status.textContent = "The shader viewer could not start. " + error.message;
+    });
+  </script>
+</body>
+</html>
