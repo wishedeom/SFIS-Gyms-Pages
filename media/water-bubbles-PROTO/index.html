@@ -23,7 +23,7 @@
 </head>
 <body>
   <h1>Water bubbles</h1>
-  <p>Water and oil screen material · PROTO</p>
+  <p>Flat-screen liquid and bubble shader test · PROTO</p>
   <main>
     <canvas id="canvas" role="img" aria-label="Air bubbles rise through liquid and disturb the surface."></canvas>
     <div id="status" role="status">Loading the shader…</div>
@@ -31,6 +31,7 @@
   <div class="controls" aria-label="Shader controls">
     <button id="water" type="button" aria-pressed="true" disabled>Water</button>
     <button id="oil" type="button" aria-pressed="false" disabled>Oil</button>
+    <button id="chemical" type="button" aria-pressed="false" disabled>Chemical dye</button>
     <label>Viscosity <input id="viscosity" type="range" min="0" max="100" value="0" disabled></label>
     <label>Bubble density <input id="density" type="range" min="0" max="100" value="72" disabled></label>
     <button id="pause" type="button" aria-pressed="false" disabled>Pause</button>
@@ -43,10 +44,16 @@
     const viscosity = document.querySelector("#viscosity");
     const water = document.querySelector("#water");
     const oil = document.querySelector("#oil");
+    const chemical = document.querySelector("#chemical");
     const pause = document.querySelector("#pause");
     const restart = document.querySelector("#restart");
     const canvas = document.querySelector("#canvas");
     let paused = false;
+    function setChemical(enabled) {
+      chemical.setAttribute("aria-pressed", String(enabled));
+      waterBubbleControl("chemical", enabled);
+    }
+    chemical.addEventListener("click", () => setChemical(chemical.getAttribute("aria-pressed") === "false"));
     density.addEventListener("input", () => waterBubbleControl("density", Number(density.value) / 100));
     function setViscosity(value) {
       viscosity.value = value;
@@ -73,7 +80,7 @@
     async function start() {
       const missing = Engine.getMissingFeatures({threads: false});
       if (missing.length) throw new Error(missing.join(" "));
-      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-adfa41c85c651471.pck.gz")]);
+      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-19b60de3994a637d.pck.gz")]);
       const engine = new Engine({executable: "index", canvas, canvasResizePolicy: 0, persistentPaths: [], focusCanvas: false});
       new ResizeObserver(() => {
         canvas.width = Math.max(1, canvas.clientWidth);
@@ -83,7 +90,8 @@
       await engine.preloadFile(pack, "index.pck");
       await engine.init();
       await engine.start({args: ["--main-pack", "index.pck"]});
-      density.disabled = viscosity.disabled = water.disabled = oil.disabled = pause.disabled = restart.disabled = false;
+      density.disabled = viscosity.disabled = water.disabled = oil.disabled = chemical.disabled = pause.disabled = restart.disabled = false;
+      setChemical(location.hash === "#chemical");
       status.hidden = true;
     }
     start().catch(error => {
