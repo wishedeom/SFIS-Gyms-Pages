@@ -40,3 +40,9 @@ OpenAI ImageGen used the earlier bubble-column concept as the material and palet
 - `concepts/oval-loop-flask-detail-PROTO.webp` — **AI-generated PROTO**, made with OpenAI ImageGen using the selected oval-loop concept as a continuity reference. The brief requested a pear flask, orthographic views, and a close-up of a split stainless collar, gasket, and union.
 - `blender/chemical-oval-loop-PROTO.blend`, `blender/chemical-flask-high-PROTO.blend`, and `blender/chemical-flask-reduced-PROTO.blend` — authored procedural Blender geometry based on the concepts. The reduced model retains open bores, bolts, and vessel volume. Its packed `flask-collar-normal-PROTO.png` was baked from the modeled high-detail collar to the UV-mapped reduced collar in Blender. No concept pixels are used in the models or the bake.
 - `viewer/` — independent Godot project and web demo for the chemical computer. The preview stills and orbit clip show these models. The concept image is displayed alongside the model as a separate prototype reference.
+
+## Remaining oval loop components
+
+- `concepts/oval-loop-vessels-detail-PROTO.webp` and `concepts/oval-loop-routing-detail-PROTO.webp` — **AI-generated PROTO**, made with OpenAI ImageGen using the oval-loop design for continuity. The briefs covered the cylinder and bulb hardware, the transfer union and bundled lines, and the braced frame.
+- `blender/chemical-oval-loop-detail-PROTO.blend` and the individual cylinder, bulb, transfer, and chassis projects — authored geometry, with separately editable high and reduced meshes. The reduced parts share the projected collar normal map on the machined fittings and frame bushings.
+- `viewer/chemical_source.gdshader` reproduces the project’s existing `prototypes/red-liquid-PROTO/red_liquid.gdshader`. `viewer/chemical_surface.gdshader` maps its live output onto the contained liquid. The concept images remain separate reference art.

@@ -52,6 +52,11 @@
     const references = [
       ["Oval return loop", "../concepts/glassware-oval-loop-PROTO.webp", "Cylinders, bulbs, and tapered flasks connected around a low oval frame."],
       ["Pear flask and clamp detail", "../concepts/oval-loop-flask-detail-PROTO.webp", "Assembled, exploded, and orthographic views of the flask and stainless collars."],
+      ["Cylinder and bulb vessel details", "../concepts/oval-loop-vessels-detail-PROTO.webp", "The cylinder and round bulb with viewports, saddles and flange details."],
+      ["Cylinder and bulb vessel details", "../concepts/oval-loop-vessels-detail-PROTO.webp", "The cylinder and round bulb with viewports, saddles and flange details."],
+      ["Transfer manifold and chassis details", "../concepts/oval-loop-routing-detail-PROTO.webp", "Parallel return lines, tube couplings, and the oval chassis supports."],
+      ["Transfer manifold and chassis details", "../concepts/oval-loop-routing-detail-PROTO.webp", "Parallel return lines, tube couplings, and the oval chassis supports."],
+      ["Oval return loop", "../concepts/glassware-oval-loop-PROTO.webp", "Cylinders, bulbs, and tapered flasks connected around a low oval frame."],
     ];
     window.showChemicalReference = index => {
       const [name, image, description] = references[index];
@@ -70,7 +75,7 @@
       if (typeof Engine === "undefined") throw new Error("The Godot loader could not download.");
       const missing = Engine.getMissingFeatures({ threads: false });
       if (missing.length) throw new Error(missing.join(" "));
-      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-4ce7cc72acff5240.pck.gz")]);
+      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-1a5ba15ddc205c62.pck.gz")]);
       status.textContent = "Starting Godot…";
       const canvas = document.querySelector("#canvas");
       const engine = new Engine({ executable: "index", canvas, canvasResizePolicy: 0, persistentPaths: [], focusCanvas: false });
