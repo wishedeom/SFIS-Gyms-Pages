@@ -124,7 +124,7 @@
       if (typeof Engine === "undefined") throw new Error("The Godot loader could not download.");
       const missing = Engine.getMissingFeatures({ threads: false });
       if (missing.length) throw new Error(missing.join(" "));
-      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-933891cca23d6dae.pck.gz")]);
+      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-121d52b154bcae51.pck.gz")]);
       status.textContent = "Starting Godot…";
       const canvas = document.querySelector("#canvas");
       const engine = new Engine({ executable: "index", canvas, canvasResizePolicy: 0, persistentPaths: [], focusCanvas: false });
