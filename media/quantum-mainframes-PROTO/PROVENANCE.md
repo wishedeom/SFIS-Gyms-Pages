@@ -2,6 +2,13 @@
 
 **AI-GENERATED — PROTO ONLY.** Generated with the built-in OpenAI ImageGen tool, using an independent text prompt per study. Web copies are resized and encoded as WebP. Design exploration only. No final-use approval.
 
+## Five-way computer room
+
+- `images/five-way-room-entry-PROTO.webp` — OpenAI ImageGen, using the project Blender render `blender/five-way-assembly-reduced-PROTO.png` as the machine reference. Prompted for an entrance view, a ring walkway, an overhead gantry, and a technician for scale.
+- `images/five-way-room-cutaway-PROTO.webp` — OpenAI ImageGen, using the generated entrance view as the continuity reference. Prompted for a three-quarter room cutaway showing the service stairs, lower deck, and cooling utilities.
+
+Both images are AI-generated concept studies and marked PROTO. The cutaway is a spatial sketch.
+
 ## images/cryostat-hall-PROTO.webp
 
 Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. A cavernous shipboard research hall with a suspended five-tier gold cryostat chandelier, dark green access gantries, glass safety enclosure, one tiny technician for scale. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
