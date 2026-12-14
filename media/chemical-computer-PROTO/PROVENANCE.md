@@ -24,3 +24,13 @@ The [chemical dye loop](../red-liquid/chemical-ai-dyes-loop-PROTO.mp4) is a capt
 | `concepts/detail-PROTO.webp` | Assembled and exploded study of a removable windowed cassette, seals, serpentine channel plate, couplings, and optical pickups. |
 
 The concepts are design exploration. Dimensions, interfaces, and material choices are provisional.
+
+## Connected glassware concepts
+
+OpenAI ImageGen used the earlier bubble-column concept as the material and palette reference. These three **AI-generated PROTO** directions explore distinct arrangements of continuous glass tubing, straight cylinders, spherical bulbs, and tapered flasks.
+
+| Gallery file | Prompt direction |
+| --- | --- |
+| `concepts/glassware-serpentine-PROTO.webp` | Wide serpentine wall rack with long parallel runs and lower returns. |
+| `concepts/glassware-bulb-tree-PROTO.webp` | Freestanding vertical tree with a central spherical junction and staggered branches. |
+| `concepts/glassware-oval-loop-PROTO.webp` | Low oval circuit with nested returns and an inner bypass. |

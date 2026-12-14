@@ -22,6 +22,8 @@
     .status { letter-spacing: .08em; }
     .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
     .refs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .glassware { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); align-items: start; }
+    .glassware .bulb { grid-area: 1 / 2 / span 2 / 3; }
     figure { margin: 0; border: 1px solid #3b505c; background: #18242e; }
     figure img { display: block; width: 100%; height: auto; }
     .refs img { aspect-ratio: 4 / 3; object-fit: contain; background: #111a21; }
@@ -30,7 +32,10 @@
     figcaption p:last-child { margin-bottom: 0; }
     footer { padding: 1rem 0 2rem; }
     @media (max-width: 47rem) { .refs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-    @media (max-width: 34rem) { .grid, .refs { grid-template-columns: 1fr; } }
+    @media (max-width: 34rem) {
+      .grid, .refs { grid-template-columns: 1fr; }
+      .glassware .bulb { grid-area: auto; }
+    }
   </style>
 </head>
 <body>
@@ -42,6 +47,7 @@
     <nav aria-label="Gallery sections">
       <a href="#references">References</a>
       <a href="#concepts">Machine concepts</a>
+      <a href="#connected-glassware">Connected glassware</a>
       <a href="#cassette">Cassette detail</a>
       <a href="../red-liquid/chemical-ai-dyes-loop-PROTO.mp4">Existing dye shader</a>
       <a href="../ai-visuals/chemical-blue-cylinder-PROTO.mp4">Cobalt cylinder shader</a>
@@ -94,6 +100,24 @@
       <figure id="cassette">
         <a href="concepts/detail-PROTO.webp"><img loading="lazy" src="concepts/detail-PROTO.webp" width="1536" height="1024" alt="Assembled and exploded concept of the removable chemical compute cassette."></a>
         <figcaption><h3>Removable compute cassette</h3><p>Assembled and exploded views of the window, gasket, channel plate, couplings, and optical pickup rail.</p><p class="credit">AI-generated · PROTO</p></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="connected-glassware">
+    <h2>Connected glassware</h2>
+    <p>Long cylinders give the dye packets a readable stretch of travel. Round bulbs mark junctions, and tapered flasks anchor the lower stages. Bundled glass tubes make the route between vessels visible.</p>
+    <div class="grid glassware">
+      <figure>
+        <a href="concepts/glassware-serpentine-PROTO.webp"><img loading="lazy" src="concepts/glassware-serpentine-PROTO.webp" width="1536" height="1024" alt="Wall-mounted chemical computer with cylinders, spherical bulbs, tapered flasks, and parallel connecting tubes."></a>
+        <figcaption><h3>Serpentine wall rack</h3><p>Parallel runs go across the rack and loop down through bulbs and lower flasks. The wide layout is easy to trace from the aisle.</p><p class="credit">AI-generated · PROTO</p></figcaption>
+      </figure>
+      <figure class="bulb">
+        <a href="concepts/glassware-bulb-tree-PROTO.webp"><img loading="lazy" src="concepts/glassware-bulb-tree-PROTO.webp" width="1024" height="1536" alt="Freestanding assembly with staggered spherical bulbs, long cylinders, and branching glass connections."></a>
+        <figcaption><h3>Bulb tree</h3><p>A large sphere anchors the center. Paired tubes branch out to smaller bulbs, tall cylinders, and low flasks.</p><p class="credit">AI-generated · PROTO</p></figcaption>
+      </figure>
+      <figure>
+        <a href="concepts/glassware-oval-loop-PROTO.webp"><img loading="lazy" src="concepts/glassware-oval-loop-PROTO.webp" width="1536" height="1024" alt="Low oval loop of horizontal cylinders, round bulbs, and pear-shaped vessels connected by glass pipes."></a>
+        <figcaption><h3>Oval return loop</h3><p>Horizontal cylinders and pear-shaped chambers sit around an oval route. A shorter inner line crosses between the stages.</p><p class="credit">AI-generated · PROTO</p></figcaption>
       </figure>
     </div>
   </section>
