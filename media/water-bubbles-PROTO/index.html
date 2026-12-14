@@ -23,12 +23,15 @@
 </head>
 <body>
   <h1>Water bubbles</h1>
-  <p>Clear-water screen material · PROTO</p>
+  <p>Water and oil screen material · PROTO</p>
   <main>
-    <canvas id="canvas" role="img" aria-label="Air bubbles rise through still water and disturb the surface."></canvas>
+    <canvas id="canvas" role="img" aria-label="Air bubbles rise through liquid and disturb the surface."></canvas>
     <div id="status" role="status">Loading the shader…</div>
   </main>
   <div class="controls" aria-label="Shader controls">
+    <button id="water" type="button" aria-pressed="true" disabled>Water</button>
+    <button id="oil" type="button" aria-pressed="false" disabled>Oil</button>
+    <label>Viscosity <input id="viscosity" type="range" min="0" max="100" value="0" disabled></label>
     <label>Bubble density <input id="density" type="range" min="0" max="100" value="72" disabled></label>
     <button id="pause" type="button" aria-pressed="false" disabled>Pause</button>
     <button id="restart" type="button" disabled>Restart</button>
@@ -37,11 +40,23 @@
   <script>
     const status = document.querySelector("#status");
     const density = document.querySelector("#density");
+    const viscosity = document.querySelector("#viscosity");
+    const water = document.querySelector("#water");
+    const oil = document.querySelector("#oil");
     const pause = document.querySelector("#pause");
     const restart = document.querySelector("#restart");
     const canvas = document.querySelector("#canvas");
     let paused = false;
     density.addEventListener("input", () => waterBubbleControl("density", Number(density.value) / 100));
+    function setViscosity(value) {
+      viscosity.value = value;
+      water.setAttribute("aria-pressed", String(value === 0));
+      oil.setAttribute("aria-pressed", String(value === 100));
+      waterBubbleControl("viscosity", value / 100);
+    }
+    viscosity.addEventListener("input", () => setViscosity(Number(viscosity.value)));
+    water.addEventListener("click", () => setViscosity(0));
+    oil.addEventListener("click", () => setViscosity(100));
     pause.addEventListener("click", () => {
       paused = !paused;
       waterBubbleControl("pause", paused);
@@ -58,7 +73,7 @@
     async function start() {
       const missing = Engine.getMissingFeatures({threads: false});
       if (missing.length) throw new Error(missing.join(" "));
-      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-7f89a5cb5d398c81.pck.gz")]);
+      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-adfa41c85c651471.pck.gz")]);
       const engine = new Engine({executable: "index", canvas, canvasResizePolicy: 0, persistentPaths: [], focusCanvas: false});
       new ResizeObserver(() => {
         canvas.width = Math.max(1, canvas.clientWidth);
@@ -68,7 +83,7 @@
       await engine.preloadFile(pack, "index.pck");
       await engine.init();
       await engine.start({args: ["--main-pack", "index.pck"]});
-      density.disabled = pause.disabled = restart.disabled = false;
+      density.disabled = viscosity.disabled = water.disabled = oil.disabled = pause.disabled = restart.disabled = false;
       status.hidden = true;
     }
     start().catch(error => {
