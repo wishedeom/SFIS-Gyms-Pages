@@ -34,3 +34,9 @@ OpenAI ImageGen used the earlier bubble-column concept as the material and palet
 | `concepts/glassware-serpentine-PROTO.webp` | Wide serpentine wall rack with long parallel runs and lower returns. |
 | `concepts/glassware-bulb-tree-PROTO.webp` | Freestanding vertical tree with a central spherical junction and staggered branches. |
 | `concepts/glassware-oval-loop-PROTO.webp` | Low oval circuit with nested returns and an inner bypass. |
+
+## Oval loop blockout and flask detail
+
+- `concepts/oval-loop-flask-detail-PROTO.webp` — **AI-generated PROTO**, made with OpenAI ImageGen using the selected oval-loop concept as a continuity reference. The brief requested a pear flask, orthographic views, and a close-up of a split stainless collar, gasket, and union.
+- `blender/chemical-oval-loop-PROTO.blend`, `blender/chemical-flask-high-PROTO.blend`, and `blender/chemical-flask-reduced-PROTO.blend` — authored procedural Blender geometry based on the concepts. The reduced model retains open bores, bolts, and vessel volume. Its packed `flask-collar-normal-PROTO.png` was baked from the modeled high-detail collar to the UV-mapped reduced collar in Blender. No concept pixels are used in the models or the bake.
+- `viewer/` — independent Godot project and web demo for the chemical computer. The preview stills and orbit clip show these models. The concept image is displayed alongside the model as a separate prototype reference.

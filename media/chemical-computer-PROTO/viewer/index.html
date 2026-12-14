@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chemical computer · Godot viewer</title>
+  <style>
+    :root { color-scheme: dark; background: #10171d; color: #eef4f5; font: 16px system-ui, sans-serif; }
+    body { margin: 0; }
+    main { position: relative; height: clamp(380px, 72dvh, 820px); }
+    canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+    canvas:focus-visible { outline: 2px solid #9bddfa; outline-offset: -2px; }
+    #status { position: absolute; inset: 0; display: grid; place-content: center; padding: 1rem; text-align: center; background: #10171d; }
+    #status[hidden] { display: none; }
+    nav { display: flex; flex-wrap: wrap; gap: .35rem 1rem; padding: .55rem 1rem; border-top: 1px solid #465e52; }
+    a { color: #9bddfa; }
+    .comparison { padding: .85rem 1rem 1.2rem; border-top: 1px solid #465e52; }
+    .comparison-inner { width: min(100%, 66rem); margin: auto; }
+    .comparison h2 { font: 1.45rem Georgia, serif; margin: 0 0 .35rem; }
+    .comparison figure { margin: 0; }
+    .comparison img { display: block; width: 100%; max-height: min(65dvh, 560px); object-fit: contain; background: #17201d; }
+    .comparison figcaption { margin-bottom: .65rem; color: #d1d9cd; }
+    .comparison a:focus-visible { outline: 2px solid #d0ad6f; outline-offset: 3px; }
+  </style>
+</head>
+<body>
+  <main>
+    <canvas id="canvas" tabindex="0" aria-label="Interactive Godot model viewer"></canvas>
+    <div id="status" role="status">Loading the Godot viewer…</div>
+  </main>
+  <section class="comparison" aria-labelledby="reference-title">
+    <div class="comparison-inner">
+      <h2 id="reference-title">Concept comparison</h2>
+      <figure>
+        <figcaption><span id="reference-name" aria-live="polite">Oval return loop</span> · AI-generated · PROTO</figcaption>
+        <a id="reference-link" href="../concepts/glassware-oval-loop-PROTO.webp" aria-label="Open full-size concept art for Oval return loop">
+          <img id="reference-image" src="../concepts/glassware-oval-loop-PROTO.webp" alt="Glass vessels are joined by blue fluid lines around an oval frame.">
+        </a>
+      </figure>
+    </div>
+  </section>
+  <nav aria-label="Related references">
+    <a href="../#connected-glassware">Concept gallery</a>
+    <a href="previews/">Still previews and demo clip</a>
+  </nav>
+  <script src="index.js"></script>
+  <script>
+    const status = document.querySelector("#status");
+    const referenceImage = document.querySelector("#reference-image");
+    const referenceLink = document.querySelector("#reference-link");
+    const referenceName = document.querySelector("#reference-name");
+    const references = [
+      ["Oval return loop", "../concepts/glassware-oval-loop-PROTO.webp", "Cylinders, bulbs, and tapered flasks connected around a low oval frame."],
+      ["Pear flask and clamp detail", "../concepts/oval-loop-flask-detail-PROTO.webp", "Assembled, exploded, and orthographic views of the flask and stainless collars."],
+    ];
+    window.showChemicalReference = index => {
+      const [name, image, description] = references[index];
+      referenceName.textContent = name;
+      referenceImage.src = image;
+      referenceImage.alt = description;
+      referenceLink.href = image;
+      referenceLink.setAttribute("aria-label", "Open concept art for " + name);
+    };
+    async function loadBinary(path) {
+      const response = await fetch(path);
+      if (!response.ok) throw new Error("Could not load " + path + " (" + response.status + ")");
+      return new Response(response.body.pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+    }
+    async function start() {
+      if (typeof Engine === "undefined") throw new Error("The Godot loader could not download.");
+      const missing = Engine.getMissingFeatures({ threads: false });
+      if (missing.length) throw new Error(missing.join(" "));
+      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-4ce7cc72acff5240.pck.gz")]);
+      status.textContent = "Starting Godot…";
+      const canvas = document.querySelector("#canvas");
+      const engine = new Engine({ executable: "index", canvas, canvasResizePolicy: 0, persistentPaths: [], focusCanvas: false });
+      new ResizeObserver(() => {
+        canvas.width = Math.max(1, canvas.clientWidth);
+        canvas.height = Math.max(1, canvas.clientHeight);
+      }).observe(canvas);
+      Engine.loadFromBuffer("index", wasm);
+      await engine.preloadFile(pack, "index.pck");
+      await engine.init();
+      await engine.start({ args: ["--main-pack", "index.pck"] });
+      status.hidden = true;
+    }
+    start().catch(error => {
+      console.error(error);
+      status.textContent = "The viewer could not start. " + error.message;
+    });
+  </script>
+</body>
+</html>
