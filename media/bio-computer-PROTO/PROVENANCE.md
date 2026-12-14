@@ -1,0 +1,18 @@
+# Biological computer prototype gallery
+
+Third-party reference images are marked **PROTO** and reproduced as resized WebPs.
+
+| Gallery file | Source and author | License |
+| --- | --- | --- |
+| `references/cajal-branching-PROTO.webp` | [Purkinje and granule cells](https://commons.wikimedia.org/wiki/File:PurkinjeCell.jpg), Santiago Ramón y Cajal | Public domain |
+| `references/mycelium-PROTO.webp` | [The root-like Mycelium of a fungus](https://commons.wikimedia.org/wiki/File:The_root-like_Mycelium_of_a_fungus.jpg), FungiFriendly | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `references/heatsink-PROTO.webp` | [Control PCB Heatsink](https://commons.wikimedia.org/wiki/File:Control_PCB_Heatsink.jpg), tony_duell | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) |
+
+The four concept assets are **AI-generated PROTO** from OpenAI ImageGen. The project captures `biomass-metal-frame-PROTO.png` and `biological-local-pulses-PROTO.png` were used as visual references for material and palette.
+
+| Gallery file | Prompt direction |
+| --- | --- |
+| `concepts/dendrite-rack-PROTO.webp` | Three branching tissue fans mounted to an open frame in a service room. |
+| `concepts/membrane-stack-PROTO.webp` | Replaceable membranes on drawer rails and a shared backplane. |
+| `concepts/suspended-spine-PROTO.webp` | A horizontal suspended node with folded tissue lobes and braided links. |
+| `concepts/tissue-interface-PROTO.webp` | Assembled and exploded views of a fictional tissue pad mount with a steel clamp and ceramic spine. |

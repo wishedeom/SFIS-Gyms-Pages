@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biological computer · PROTO studies</title>
+<style>
+  :root { color-scheme: dark; background: #181415; color: #f2eae1; font: 16px/1.55 system-ui, sans-serif; }
+  body { margin: 0; }
+  main { width: min(92%, 78rem); margin: auto; }
+  h1, h2 { font-family: Georgia, serif; font-weight: 400; line-height: 1.1; }
+  h1 { margin: .3rem 0 .6rem; font-size: clamp(2.8rem, 8vw, 5.5rem); }
+  h2 { margin: 0 0 1rem; font-size: 2.1rem; }
+  h3 { margin: 0; font-size: 1.16rem; }
+  p { max-width: 70ch; }
+  a { color: #f2c58f; text-underline-offset: .2em; }
+  a:focus-visible { outline: 2px solid #f2c58f; outline-offset: 4px; }
+  nav { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; }
+  header, section { padding: 2rem 0; border-bottom: 1px solid #604d4b; }
+  footer { padding: 1.1rem 0 2rem; }
+  .grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1rem; }
+  .refs { grid-template-columns: repeat(4,minmax(0,1fr)); }
+  figure { margin: 0; border: 1px solid #604d4b; background: #251d1e; }
+  figure img { display: block; width: 100%; height: auto; }
+  .refs img { aspect-ratio: 4/3; object-fit: contain; background: #161315; }
+  figcaption { padding: .85rem 1rem 1rem; }
+  figcaption p { margin: .4rem 0 0; }
+  .credit { color: #d2bfb4; font-size: .85rem; }
+  @media (max-width: 55rem) { .refs { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+  @media (max-width: 36rem) { .grid, .refs { grid-template-columns: 1fr; } }
+</style>
+<main>
+  <header>
+    <div class="credit">SHIPBOARD AI · PROTO</div>
+    <h1>Biological computer</h1>
+    <p>Dark red tissue forms broad computational surfaces. Pale branching fibers connect them, with small amber pulses marking active paths. Ceramic standoffs, fixed frames, and replaceable clamps show how the grown material fits into serviceable ship hardware.</p>
+    <nav aria-label="Gallery sections"><a href="#references">References</a><a href="#concepts">Machine concepts</a><a href="#interface">Interface detail</a><a href="../ai-visuals/biological-local-pulses-PROTO.mp4">Existing local-pulse shader</a></nav>
+  </header>
+  <section id="references">
+    <h2>Visual references</h2>
+    <div class="grid refs">
+      <figure><a href="references/cajal-branching-PROTO.webp"><img src="references/cajal-branching-PROTO.webp" alt="Historic drawing of neurons with fine branching arbors."></a><figcaption><h3>Branch hierarchy</h3><p>Large trunks divide into progressively finer routes.</p><p class="credit">Santiago Ramón y Cajal · PROTO · <a href="https://commons.wikimedia.org/wiki/File:PurkinjeCell.jpg">Public-domain source</a></p></figcaption></figure>
+      <figure><a href="references/mycelium-PROTO.webp"><img src="references/mycelium-PROTO.webp" alt="Pale branching fibers extending across a forest floor."></a><figcaption><h3>Fiber bundles</h3><p>Pale, irregular bundles converge into wider paths.</p><p class="credit">FungiFriendly · PROTO · <a href="https://commons.wikimedia.org/wiki/File:The_root-like_Mycelium_of_a_fungus.jpg">Source</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p></figcaption></figure>
+      <figure><a href="references/heatsink-PROTO.webp"><img src="references/heatsink-PROTO.webp" alt="Electronic control board mounted beside a metal heat spreader."></a><figcaption><h3>Mounted electronics</h3><p>Board edges, screw locations, and the metal plate make the mount readable.</p><p class="credit">tony_duell · PROTO · <a href="https://commons.wikimedia.org/wiki/File:Control_PCB_Heatsink.jpg">Source</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p></figcaption></figure>
+      <figure><a href="../ai-visuals/biological-local-pulses-PROTO.mp4"><img src="../ai-visuals/biological-local-pulses-PROTO.png" alt="Project shader showing localized highlights moving over a ridged biological surface."></a><figcaption><h3>Existing biological shader</h3><p>Localized pulses and ridged biomass provide the motion and material reference. Click to play the capture.</p><p class="credit">Project shader capture · PROTO</p></figcaption></figure>
+    </div>
+  </section>
+  <section id="concepts">
+    <h2>Machine concepts</h2>
+    <div class="grid">
+      <figure><a href="concepts/dendrite-rack-PROTO.webp"><img width="1536" height="1024" src="concepts/dendrite-rack-PROTO.webp" alt="Open rectangular rack holding three branching tissue fans."></a><figcaption><h3>Dendrite rack</h3><p>Three branching fans spread across an open frame, leaving enough space to follow the signal routes from the aisle.</p><p class="credit">AI-generated · PROTO</p></figcaption></figure>
+      <figure><a href="concepts/membrane-stack-PROTO.webp"><img width="1536" height="1024" src="concepts/membrane-stack-PROTO.webp" alt="A stack of removable tissue cassettes, with one cassette extended on rails."></a><figcaption><h3>Membrane stack</h3><p>Ridged tissue is held in removable cassettes. Rails expose individual membranes, and a backplane gathers their fibers.</p><p class="credit">AI-generated · PROTO</p></figcaption></figure>
+      <figure><a href="concepts/suspended-spine-PROTO.webp"><img loading="lazy" width="1536" height="1024" src="concepts/suspended-spine-PROTO.webp" alt="Folded tissue modules suspended along a branching spine above a service bench."></a><figcaption><h3>Suspended spine</h3><p>Folded tissue hangs from a horizontal support, with pale bundles linking the lobes above a clear service bench.</p><p class="credit">AI-generated · PROTO</p></figcaption></figure>
+      <figure id="interface"><a href="concepts/tissue-interface-PROTO.webp"><img loading="lazy" width="1536" height="1024" src="concepts/tissue-interface-PROTO.webp" alt="Assembled and exploded views of a removable clamp with layered tissue and bundled fibers."></a><figcaption><h3>Removable tissue interface</h3><p>A close-up study of the plate, ceramic support, tissue pad, and bundled fibers shared by the machine directions.</p><p class="credit">AI-generated · PROTO</p></figcaption></figure>
+    </div>
+  </section>
+  <footer><a href="PROVENANCE.md">Source credits and image provenance</a></footer>
+</main>
