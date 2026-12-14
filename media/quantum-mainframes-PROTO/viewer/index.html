@@ -46,6 +46,7 @@
   <nav aria-label="Related references">
     <a href="../#five-way-annular-core">Concept gallery</a>
     <a href="../component-studies/">Modelling plans</a>
+    <a href="../material-studies/">Material studies</a>
     <a href="previews/">Still previews and demo clip</a>
   </nav>
   <script src="index.js"></script>
@@ -112,7 +113,7 @@
       if (typeof Engine === "undefined") throw new Error("The Godot loader could not download.");
       const missing = Engine.getMissingFeatures({ threads: false });
       if (missing.length) throw new Error(missing.join(" "));
-      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-0c8a9012fce393fe.pck.gz")]);
+      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-925eb21a8fe1f503.pck.gz")]);
       status.textContent = "Starting Godot…";
       const canvas = document.querySelector("#canvas");
       const engine = new Engine({ executable: "index", canvas, canvasResizePolicy: 0, persistentPaths: [], focusCanvas: false });
