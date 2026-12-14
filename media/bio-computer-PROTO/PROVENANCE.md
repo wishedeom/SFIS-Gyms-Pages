@@ -18,3 +18,5 @@ The four concept assets are **AI-generated PROTO** from OpenAI ImageGen. The pro
 | `concepts/tissue-interface-PROTO.webp` | Assembled and exploded views of a fictional tissue pad mount with a steel clamp and ceramic spine. |
 
 `concepts/dendrite-over-spine-PROTO.webp` is **AI-generated PROTO**, using the dendrite-rack and suspended-spine concepts as references for a cutaway with the dendrite fans on the upper deck and the hanging spine below.
+
+`concepts/dendrite-growth-wall-PROTO.webp` is **AI-generated PROTO**, using the earlier two-level cutaway as the reference. The brief reworks the upper wall into five stages of fictional dendrite growth, with roots entering the suspended spine beneath the deck.
