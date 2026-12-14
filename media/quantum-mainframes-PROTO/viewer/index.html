@@ -61,7 +61,7 @@
       ["Elevated waveguide", "../component-studies/waveguide-PROTO.webp", "An isolated gold waveguide with ribbed collars and exposed conductors."],
       ["Cryogenic tower", "../component-studies/tower-PROTO.webp", "A green tower with a gold bridge socket and service balcony."],
       ["Pentagonal hub", "../component-studies/hub-PROTO.webp", "A gold pentagonal junction with five radial connections."],
-      ["Core vessel", "../component-studies/core-PROTO.webp", "A tall green core vessel surrounded by gold guard hoops."],
+      ["Core vessel", "../component-studies/vessel-refinement-PROTO.webp", "Refined green core vessel with three observation bays, guard hoops, and a service plinth."],
       ["Annular deck sector", "../component-studies/annulus-PROTO.webp", "A curved gold deck sector with grilles and a green inner wall."],
       ["Assembled hub socket", "../component-studies/socket-assembled-PROTO.webp", "A short gold socket with a stepped open bore, split shell, and a bolted locking ring."],
     ];
@@ -80,6 +80,11 @@
     }
     const detailOptions = {
       3: hubReferences.map((reference, index) => [reference, ["Overview", "Socket and hatch", "Underside coupling"][index]]),
+      4: [
+        [references[4], "Overview"],
+        [["Vessel sight glass and guard hoop", "../component-studies/vessel-sightglass-guard-PROTO.webp", "Green observation glass, a gold guard hoop splice, and its mounting bracket."], "Sight glass and guard"],
+        [["Vessel service plinth", "../component-studies/vessel-service-plinth-PROTO.webp", "Jade service hatches, a pull-out cassette, and an angled console."], "Service plinth"],
+      ],
       6: [
         [references[6], "Assembled"],
         [["Exploded hub socket", "../component-studies/socket-exploded-PROTO.webp", "The socket flange, sleeve, segmented shell, and locking ring pulled apart along their common axis."], "Exploded"],
@@ -113,7 +118,7 @@
       if (typeof Engine === "undefined") throw new Error("The Godot loader could not download.");
       const missing = Engine.getMissingFeatures({ threads: false });
       if (missing.length) throw new Error(missing.join(" "));
-      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-4072a16346cf9bf7.pck.gz")]);
+      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-934e7c4cdd783a1e.pck.gz")]);
       status.textContent = "Starting Godot…";
       const canvas = document.querySelector("#canvas");
       const engine = new Engine({ executable: "index", canvas, canvasResizePolicy: 0, persistentPaths: [], focusCanvas: false });

@@ -50,3 +50,24 @@ Isolate exactly ONE of the five protruding circular waveguide sockets from this 
 **AI-GENERATED — PROTO ONLY.** Built-in ImageGen study based on the hub socket and hatch reference. Resized and converted to WebP.
 
 Exploded-view render for a 3D modeller of ONE of the five short protruding gold circular waveguide sockets shown in the reference. Components separated along a single horizontal axis with small readable gaps: rear bolted mounting flange with thin green gasket, hollow dark sleeve with stepped through-bore and three locking lugs, short split gold shell with vent windows, then a thick front gold locking ring with eight screw seats and individual fasteners. Maintain a genuinely open female bore. Show part thickness, keyways, vent openings and how sleeves nest. Use charcoal studio background, warm brushed gold alloy, dark steel and jade green insulation. No text or arrows, no complete hub, a single coherent mechanical exploded assembly.
+
+
+## vessel-refinement-PROTO.webp
+
+**AI-GENERATED — PROTO ONLY.** Built-in ImageGen edit of the original core vessel concept. Resized and converted to WebP.
+
+Refine the supplied sci-fi core concept for original 3D modelling. Full-length portrait concept of this same vertical core vessel, conforming to overall height 7.5 m and base diameter 4.8 m. Three stacked emerald observation chambers on the same narrow vessel with dark graphite glazing joints, long structural jade ribs, two split warm gold protective hoops and attachment brackets around its middle, and a broad polygonal service plinth with doors and two compact pull-out consoles. Keep the upper coupling low-profile so the vessel can fit just below the overhead hub. Emphasize believable assembly and the glow contained inside the glazing. Single full silhouette with generous margins. Industrial concept render, deep jade ceramic enamel, satin brushed gold and grey steel, neutral charcoal studio, physically readable bevels and seams, no text, annotation or logos.
+
+
+## vessel-sightglass-guard-PROTO.webp
+
+**AI-GENERATED — PROTO ONLY.** Built-in ImageGen edit of the original core vessel concept. Resized and converted to WebP.
+
+Refine the supplied sci-fi core concept for original 3D modelling. Oblique macro concept study of one curved green observation panel and the joint between two stacked segments on the supplied vessel. Show segmented smoked green sight glass behind an anodized metal perimeter, internal emitter and ceramic carrier rings visible through the green, one gold guard-hoop junction with real split flange, twin bolts and a stand-off bracket anchored to a jade upright. Hardware reads at a glance and avoids clutter. Industrial concept render, deep jade ceramic enamel, satin brushed gold and grey steel, neutral charcoal studio, physically readable bevels and seams, no text, annotation or logos.
+
+
+## vessel-service-plinth-PROTO.webp
+
+**AI-GENERATED — PROTO ONLY.** Built-in ImageGen edit of the original core vessel concept. Resized and converted to WebP.
+
+Refine the supplied sci-fi core concept for original 3D modelling. Low three-quarter detail concept of the base of this same emerald core vessel. Show two polygonal plinth service sectors, one with a closed jade hatch with four captive fasteners and a little amber status light, one with a partly withdrawn graphite cassette and two gold guide rails, prominent toe clearance, black vents and an angled green service console. The vessel foot is visible above; keep the same deep green and gold palette. Industrial concept render, deep jade ceramic enamel, satin brushed gold and grey steel, neutral charcoal studio, physically readable bevels and seams, no text, annotation or logos.
