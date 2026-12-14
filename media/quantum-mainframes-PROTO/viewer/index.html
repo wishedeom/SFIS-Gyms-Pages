@@ -64,6 +64,8 @@
       ["Core vessel", "../component-studies/vessel-refinement-PROTO.webp", "Refined green core vessel with three observation bays, guard hoops, and a service plinth."],
       ["Annular deck sector", "../component-studies/annulus-PROTO.webp", "A curved gold deck sector with grilles and a green inner wall."],
       ["Assembled hub socket", "../component-studies/socket-assembled-PROTO.webp", "A short gold socket with a stepped open bore, split shell, and a bolted locking ring."],
+      ["Faceted chamber cutaway", "../images/five-way-room-hedron-cutaway-PROTO.webp", "Faceted roof ribs above the computer, with the service deck and cooling mains shown in section."],
+      ["Rib shoulder joint", "../component-studies/chamber-rib-shoulder-PROTO.webp", "Bolted gusset plates and twin box sections in assembled and exploded views."],
     ];
     const hubReferences = [
       references[3],
@@ -88,6 +90,10 @@
       6: [
         [references[6], "Assembled"],
         [["Exploded hub socket", "../component-studies/socket-exploded-PROTO.webp", "The socket flange, sleeve, segmented shell, and locking ring pulled apart along their common axis."], "Exploded"],
+      ],
+      7: [
+        [references[7], "Cutaway"],
+        [["Faceted chamber entrance", "../images/five-way-room-hedron-entry-PROTO.webp", "Entrance perspective showing the ribbed pressure shell and maintenance gantry."], "Entrance"],
       ],
     };
     window.showQuantumReference = index => {
@@ -118,7 +124,7 @@
       if (typeof Engine === "undefined") throw new Error("The Godot loader could not download.");
       const missing = Engine.getMissingFeatures({ threads: false });
       if (missing.length) throw new Error(missing.join(" "));
-      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-6f5bd6f8d54b07c0.pck.gz")]);
+      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-7d60796243491d7e.pck.gz")]);
       status.textContent = "Starting Godot…";
       const canvas = document.querySelector("#canvas");
       const engine = new Engine({ executable: "index", canvas, canvasResizePolicy: 0, persistentPaths: [], focusCanvas: false });

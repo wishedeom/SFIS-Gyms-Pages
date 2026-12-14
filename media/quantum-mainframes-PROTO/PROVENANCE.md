@@ -14,6 +14,8 @@ Both images are AI-generated concept studies and marked PROTO. The cutaway is a 
 
 The faceted studies are AI-generated and marked PROTO. Joint details, dimensions, and clearances are illustrative.
 
+- `component-studies/chamber-rib-shoulder-PROTO.webp` — OpenAI ImageGen, using the faceted chamber cutaway as a structural reference. Prompted for assembled and exploded views of the steel box sections, bolted gussets, and recessed warm-white service light. AI-generated concept art for prototype use only.
+
 ## images/cryostat-hall-PROTO.webp
 
 Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. A cavernous shipboard research hall with a suspended five-tier gold cryostat chandelier, dark green access gantries, glass safety enclosure, one tiny technician for scale. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
