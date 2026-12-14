@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chemical computer · PROTO studies</title>
+  <style>
+    :root { color-scheme: dark; font: 16px/1.55 system-ui, sans-serif; background: #10171d; color: #eef4f5; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(92%, 82rem); margin: auto; }
+    header, section { padding: 2rem 0; border-bottom: 1px solid #3b505c; }
+    h1, h2, h3 { line-height: 1.08; }
+    h1 { font: 500 clamp(2.9rem, 8vw, 6.5rem)/1 Georgia, serif; margin: .35em 0 .25em; }
+    h2 { font: 500 2.25rem/1.15 Georgia, serif; margin: 0 0 1rem; }
+    h3 { margin: 0 0 .45rem; font-size: 1.2rem; }
+    p { max-width: 72ch; }
+    a { color: #9bddfa; text-underline-offset: .2em; }
+    a:focus-visible { outline: 2px solid #ffd286; outline-offset: 4px; }
+    nav { display: flex; gap: .8rem 1.3rem; flex-wrap: wrap; }
+    .status, .credit { font-size: .81rem; color: #b8cbd5; }
+    .status { letter-spacing: .08em; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+    .refs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    figure { margin: 0; border: 1px solid #3b505c; background: #18242e; }
+    figure img { display: block; width: 100%; height: auto; }
+    .refs img { aspect-ratio: 4 / 3; object-fit: contain; background: #111a21; }
+    figcaption { padding: 1rem; }
+    figcaption p { margin: 0 0 .55rem; }
+    figcaption p:last-child { margin-bottom: 0; }
+    footer { padding: 1rem 0 2rem; }
+    @media (max-width: 47rem) { .refs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 34rem) { .grid, .refs { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="status">SHIPBOARD AI · PROTO</div>
+    <h1>Chemical computer</h1>
+    <p>Dye fronts, bubbles, and reaction waves make the computer’s activity visible through glass. Cobalt carrier fluid gives the machine a base color, with red, yellow, and green appearing where a signal is moving. Stainless frames, gasketed windows, and removable cassettes give technicians access to the wet hardware.</p>
+    <nav aria-label="Gallery sections">
+      <a href="#references">References</a>
+      <a href="#concepts">Machine concepts</a>
+      <a href="#cassette">Cassette detail</a>
+      <a href="../red-liquid/chemical-ai-dyes-loop-PROTO.mp4">Existing dye shader</a>
+      <a href="../ai-visuals/chemical-blue-cylinder-PROTO.mp4">Cobalt cylinder shader</a>
+    </nav>
+  </header>
+  <section id="references">
+    <h2>Real-world references</h2>
+    <div class="grid refs">
+      <figure>
+        <a href="references/reaction-waves-PROTO.webp"><img src="references/reaction-waves-PROTO.webp" alt="Spiraling fronts in a shallow oscillatory reaction dish."></a>
+        <figcaption><h3>Oscillating fronts</h3><p>Spiral and concentric waves suggest a readable signal spreading across a reaction plate.</p><p class="credit">PROTO · Stephen Morris, chemistry by Michael Rogers · <a href="https://commons.wikimedia.org/wiki/File:Belousov_Zhabotinsky_reaction_(4013035510).jpg">Source</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p></figcaption>
+      </figure>
+      <figure>
+        <a href="references/microfluidic-chip-PROTO.webp"><img src="references/microfluidic-chip-PROTO.webp" alt="Close-up of a layered microfluidic chip."></a>
+        <figcaption><h3>Microfluidic chip</h3><p>Fine channels and layered transparent construction for the removable compute cassettes.</p><p class="credit">PROTO · FMNLab · <a href="https://commons.wikimedia.org/wiki/File:Microfluidic_chip_for_point-of-care_medical_devices.jpg">Source</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></figcaption>
+      </figure>
+      <figure>
+        <a href="references/glass-reactor-PROTO.webp"><img src="references/glass-reactor-PROTO.webp" alt="Laboratory reactor vessel with a transparent body and ports above."></a>
+        <figcaption><h3>Instrumented vessel</h3><p>Glass vessels, lid-mounted lines, and external fittings for the bubble column design.</p><p class="credit">PROTO · Habin Zhang · <a href="https://commons.wikimedia.org/wiki/File:Bioreactor_for_cell_culture_in_the_laboratory.jpg">Source</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></p></figcaption>
+      </figure>
+      <figure>
+        <a href="references/sight-glass-PROTO.webp"><img loading="lazy" src="references/sight-glass-PROTO.webp" alt="Industrial in-line sight glass in a stainless pipe fitting."></a>
+        <figcaption><h3>In-line sight glass</h3><p>A clear inspection window where a pulse can be seen passing through an otherwise opaque pipe.</p><p class="credit">PROTO · jasonwoodhead23 · <a href="https://commons.wikimedia.org/wiki/File:Sight_glass.jpg">Source</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p></figcaption>
+      </figure>
+      <figure>
+        <a href="references/pipe-manifold-PROTO.webp"><img loading="lazy" src="references/pipe-manifold-PROTO.webp" alt="Metal process pipes and valves on industrial equipment."></a>
+        <figcaption><h3>Pipe and valve assembly</h3><p>Valve handles, bolted joints, and bends give larger runs a recognizable maintenance layout.</p><p class="credit">PROTO · Nenad Stojković / Shixart1985 · <a href="https://commons.wikimedia.org/wiki/File:Close_view_of_pipes_and_valves_on_a_machine_in_an_industrial_setting.jpg">Source</a> · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></p></figcaption>
+      </figure>
+      <figure>
+        <a href="../red-liquid/chemical-ai-dyes-loop-PROTO.mp4"><img loading="lazy" src="../red-liquid/chemical-ai-dyes-still-PROTO.png" alt="Existing project shader showing turbulent dye bands around dark pockets."></a>
+        <figcaption><h3>Project dye shader</h3><p>Turbulent dye bands and dark pockets give the fluid its visual character. Click the still to play the existing loop.</p><p class="credit">PROTO · Project shader capture</p></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section id="concepts">
+    <h2>Machine concepts</h2>
+    <div class="grid">
+      <figure>
+        <a href="concepts/cascade-PROTO.webp"><img loading="lazy" src="concepts/cascade-PROTO.webp" width="1536" height="1024" alt="Stepped rows of wide glass chemical reaction cassettes with return piping and a service aisle."></a>
+        <figcaption><h3>Cassette cascade</h3><p>Three staggered tiers expose the reaction cells from the service aisle. Return piping and a containment trough sit underneath.</p><p class="credit">AI-generated · PROTO</p></figcaption>
+      </figure>
+      <figure>
+        <a href="concepts/columns-PROTO.webp"><img loading="lazy" src="concepts/columns-PROTO.webp" width="1536" height="1024" alt="Banks of tall glass bubble columns separated by a service aisle."></a>
+        <figcaption><h3>Bubble-column gallery</h3><p>Paired glass columns make buoyancy, bubbles, and colored slugs the main visual signals. A center aisle provides access to the vessel banks.</p><p class="credit">AI-generated · PROTO</p></figcaption>
+      </figure>
+      <figure>
+        <a href="concepts/plates-PROTO.webp"><img loading="lazy" src="concepts/plates-PROTO.webp" width="1536" height="1024" alt="A low metal frame containing vertical reaction plates, with one plate pulled out."></a>
+        <figcaption><h3>Reaction-plate archive</h3><p>Thin vertical plates slide out on rails. The large flat windows make spiral fronts and interactions between waves easy to see.</p><p class="credit">AI-generated · PROTO</p></figcaption>
+      </figure>
+      <figure id="cassette">
+        <a href="concepts/detail-PROTO.webp"><img loading="lazy" src="concepts/detail-PROTO.webp" width="1536" height="1024" alt="Assembled and exploded concept of the removable chemical compute cassette."></a>
+        <figcaption><h3>Removable compute cassette</h3><p>Assembled and exploded views of the window, gasket, channel plate, couplings, and optical pickup rail.</p><p class="credit">AI-generated · PROTO</p></figcaption>
+      </figure>
+    </div>
+  </section>
+  <footer><a href="PROVENANCE.md">Source credits and image provenance</a></footer>
+</main>
+</body>
+</html>
