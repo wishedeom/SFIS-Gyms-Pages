@@ -16,3 +16,5 @@ The four concept assets are **AI-generated PROTO** from OpenAI ImageGen. The pro
 | `concepts/membrane-stack-PROTO.webp` | Replaceable membranes on drawer rails and a shared backplane. |
 | `concepts/suspended-spine-PROTO.webp` | A horizontal suspended node with folded tissue lobes and braided links. |
 | `concepts/tissue-interface-PROTO.webp` | Assembled and exploded views of a fictional tissue pad mount with a steel clamp and ceramic spine. |
+
+`concepts/dendrite-over-spine-PROTO.webp` is **AI-generated PROTO**, using the dendrite-rack and suspended-spine concepts as references for a cutaway with the dendrite fans on the upper deck and the hanging spine below.
