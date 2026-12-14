@@ -9,6 +9,11 @@
 
 Both images are AI-generated concept studies and marked PROTO. The cutaway is a spatial sketch.
 
+- `images/five-way-room-hedron-entry-PROTO.webp` — OpenAI ImageGen, using the round entrance and cutaway studies as references for the machine and circulation. Prompted for flat triangular infill, deep bolted ribs at the facet joints, angular buttresses, and a polygonal crown.
+- `images/five-way-room-hedron-cutaway-PROTO.webp` — OpenAI ImageGen, using the faceted entrance and earlier cutaway as references. Prompted to expose the roof section, perimeter supports, and lower coolant service deck.
+
+The faceted studies are AI-generated and marked PROTO. Joint details, dimensions, and clearances are illustrative.
+
 ## images/cryostat-hall-PROTO.webp
 
 Stylized-concept, one standalone landscape image for a sci-fi immersive sim visual brainstorming gallery. A cavernous shipboard research hall with a suspended five-tier gold cryostat chandelier, dark green access gantries, glass safety enclosure, one tiny technician for scale. Palette strictly deep evergreen/jade, real warm brushed or plated gold, graphite neutrals. Grounded engineering concept art with clear forms, readable lighting, believable maintenance and material separation. The image is an independent design option, allow distinct architecture and mood. No titles, annotations, typography, watermark, borders or collage. Show the requested scale clearly.
