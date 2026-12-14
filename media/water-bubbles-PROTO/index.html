@@ -25,7 +25,7 @@
   <h1>Water bubbles</h1>
   <p>Flat-screen liquid and bubble shader test · PROTO</p>
   <main>
-    <canvas id="canvas" role="img" aria-label="Air bubbles rise through liquid and disturb the surface."></canvas>
+    <canvas id="canvas" role="img" aria-label="Test view of rising bubbles or rising chemical dye under a waterline."></canvas>
     <div id="status" role="status">Loading the shader…</div>
   </main>
   <div class="controls" aria-label="Shader controls">
@@ -33,7 +33,7 @@
     <button id="oil" type="button" aria-pressed="false" disabled>Oil</button>
     <button id="chemical" type="button" aria-pressed="false" disabled>Chemical dye</button>
     <label>Viscosity <input id="viscosity" type="range" min="0" max="100" value="0" disabled></label>
-    <label>Bubble density <input id="density" type="range" min="0" max="100" value="72" disabled></label>
+    <label><span id="density-label">Bubble density</span> <input id="density" type="range" min="0" max="100" value="72" disabled></label>
     <button id="pause" type="button" aria-pressed="false" disabled>Pause</button>
     <button id="restart" type="button" disabled>Restart</button>
   </div>
@@ -41,6 +41,7 @@
   <script>
     const status = document.querySelector("#status");
     const density = document.querySelector("#density");
+    const densityLabel = document.querySelector("#density-label");
     const viscosity = document.querySelector("#viscosity");
     const water = document.querySelector("#water");
     const oil = document.querySelector("#oil");
@@ -51,6 +52,7 @@
     let paused = false;
     function setChemical(enabled) {
       chemical.setAttribute("aria-pressed", String(enabled));
+      densityLabel.textContent = enabled ? "Dye activity" : "Bubble density";
       waterBubbleControl("chemical", enabled);
     }
     chemical.addEventListener("click", () => setChemical(chemical.getAttribute("aria-pressed") === "false"));
@@ -80,7 +82,7 @@
     async function start() {
       const missing = Engine.getMissingFeatures({threads: false});
       if (missing.length) throw new Error(missing.join(" "));
-      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-19b60de3994a637d.pck.gz")]);
+      const [wasm, pack] = await Promise.all([loadBinary("index-e4a43dbae28662b2.wasm.gz"), loadBinary("index-17599bc72f419c54.pck.gz")]);
       const engine = new Engine({executable: "index", canvas, canvasResizePolicy: 0, persistentPaths: [], focusCanvas: false});
       new ResizeObserver(() => {
         canvas.width = Math.max(1, canvas.clientWidth);
