@@ -20,3 +20,5 @@ The four concept assets are **AI-generated PROTO** from OpenAI ImageGen. The pro
 `concepts/dendrite-over-spine-PROTO.webp` is **AI-generated PROTO**, using the dendrite-rack and suspended-spine concepts as references for a cutaway with the dendrite fans on the upper deck and the hanging spine below.
 
 `concepts/dendrite-growth-wall-PROTO.webp` is **AI-generated PROTO**, using the earlier two-level cutaway as the reference. The brief reworks the upper wall into five stages of fictional dendrite growth, with roots entering the suspended spine beneath the deck.
+
+The Blender blockout and tissue interface are procedural PROTO models. The reduced interface uses a tangent-space normal bake from the authored high-detail tissue mesh. The Godot preview reuses the project's living-tissue shader on the suspended lobes. Gallery concept images remain separate from the geometry and bake.
